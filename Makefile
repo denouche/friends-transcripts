@@ -6,7 +6,7 @@ help: ## display this help
 	@echo " $(shell cat Makefile | sed -E '/^[a-zA-Z-]+:.*##.*/!d;s/## *//;s/$$/\\n/')"
 
 
-build: ## build the dist/markdown/* and dist/epub/* files
-	./scripts/build.sh
+build: ## build the generated/transcriptions/fr/markdown/* and generated/transcriptions/fr/epub/* files
+	./tools/build.sh
 
 
