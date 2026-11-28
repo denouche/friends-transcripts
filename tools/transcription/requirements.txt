@@ -1,0 +1,5 @@
+whisperx
+pyannote.audio
+av
+numpy
+torch

@@ -1,0 +1,1867 @@
+1
+00:00:04,857 --> 00:00:05,657
+[Chandler] Salut les jeunes !
+
+2
+00:00:05,677 --> 00:00:06,458
+[Chandler] Salut, salut !
+
+3
+00:00:06,478 --> 00:00:08,859
+[Chandler] Chérie, je nous ai réservé une chambre au Woodford Inn pour ce week-end.
+
+4
+00:00:09,139 --> 00:00:10,940
+[Monica] L'auberge dans le Vermont ?
+
+5
+00:00:10,960 --> 00:00:13,761
+[Monica] Tu avais saisi l'allusion !
+
+6
+00:00:13,781 --> 00:00:15,222
+[Rachel] Attendez, vous n'allez pas partir ce week-end ?
+
+7
+00:00:15,242 --> 00:00:17,543
+[Rachel] C'est l'anniversaire d'Emma et on veut faire une fête.
+
+8
+00:00:17,563 --> 00:00:20,325
+[Monica] Mais vous ne pouvez pas la faire quand on reviendra ?
+
+9
+00:00:20,345 --> 00:00:22,446
+[Rachel] Si on attend, ce ne sera plus vraiment son anniversaire.
+
+10
+00:00:22,946 --> 00:00:26,928
+[Chandler] Oui, et depuis quand se souvient-on de son anniversaire quand on a un an ?
+
+11
+00:00:28,722 --> 00:00:31,003
+[Ross] Non, mais vous vous rendez bien compte que c'est important pour nous ?
+
+12
+00:00:31,023 --> 00:00:34,025
+[Monica] Je suis désolée, mais Chandler et moi, on a vraiment besoin d'un week-end à la campagne.
+
+13
+00:00:34,065 --> 00:00:36,646
+[Monica] Il faut qu'on se reconnecte, émotionnellement.
+
+14
+00:00:36,686 --> 00:00:38,507
+[Chandler] Et il y a un truc que j'ai vraiment envie qu'on fasse.
+
+15
+00:00:38,547 --> 00:00:40,128
+[Chandler] Oui, j'ai vu ça dans un magazine pour hommes.
+
+16
+00:00:41,649 --> 00:00:44,731
+[Rachel] Mais vous ne pourriez pas partir le lendemain et assister à la fête ?
+
+17
+00:00:44,771 --> 00:00:47,072
+[Ross] Oui, on aimerait mieux que tout le monde soit là.
+
+18
+00:00:47,092 --> 00:00:50,554
+[Ross] Même si ça doit retarder de quelques heures les bizarres rissexuels que tu veux faire avec ma sœur.
+
+19
+00:00:52,598 --> 00:00:54,799
+[Rachel] Et puis, pour vous aussi, je trouve que c'est important d'être là.
+
+20
+00:00:54,819 --> 00:00:59,421
+[Rachel] Je me dis qu'elle peut pas fêter son premier anniversaire sans la présence de sa tante et de son oncle.
+
+21
+00:00:59,461 --> 00:01:01,542
+[Monica] Bon, d'accord, on va rester.
+
+22
+00:01:01,582 --> 00:01:03,103
+[Charlie] On partira tout de suite après la fête.
+
+23
+00:01:03,123 --> 00:01:03,703
+[Monica] Parfait.
+
+24
+00:01:03,723 --> 00:01:06,284
+[Chandler] Mais si jamais on ne fait pas les petits trucs que j'ai lus à cause de cette fête...
+
+25
+00:01:06,304 --> 00:01:08,786
+[Monica] Crois-moi, si on ne le fait pas, ce sera pas à cause de l'anniversaire.
+
+26
+00:01:15,769 --> 00:01:22,412
+[Monica] So no one thought your life was gonna be this way Your job's a joke, you broke
+
+27
+00:01:26,594 --> 00:01:30,763
+[Joey] Sous-titrage Société Radio-Canada
+
+28
+00:01:49,326 --> 00:01:55,288
+[Rachel] Tu vois, moi, quand j'étais petite fille, le jour de mon anniversaire, mon père cachait tous mes cadeaux dans chacune des pièces de la maison.
+
+29
+00:01:55,328 --> 00:01:58,350
+[Rachel] Et ensuite, il dessinait une carte au trésor qui m'aidait à les retrouver.
+
+30
+00:01:58,410 --> 00:02:01,351
+[Phoebe] Oh, les traditions familiales, moi, j'ai toujours adoré ça.
+
+31
+00:02:02,051 --> 00:02:08,734
+[Phoebe] Eh ben, quand Ursula et moi, on était enfants, à notre anniversaire, notre beau-père partait vendre son sang pour nous acheter de la nourriture.
+
+32
+00:02:12,141 --> 00:02:13,001
+[Ross] Salut les filles !
+
+33
+00:02:13,101 --> 00:02:13,661
+[Phoebe] Salut !
+
+34
+00:02:13,762 --> 00:02:16,362
+[Ross] Alors oui, j'ai apporté la caméra pour qu'elle ait un souvenir plus tard.
+
+35
+00:02:16,422 --> 00:02:17,103
+[Rachel] Oh, bonne idée !
+
+36
+00:02:17,123 --> 00:02:21,384
+[Rachel] On a pensé faire une cassette de tous les anniversaires d'Emma et de la lui offrir pour ses 18 ans.
+
+37
+00:02:21,404 --> 00:02:22,524
+[Phoebe] Ah oui, c'est drôle !
+
+38
+00:02:22,584 --> 00:02:24,345
+[Phoebe] Oui, c'est une sorte de machine à remonter le temps.
+
+39
+00:02:24,385 --> 00:02:25,045
+[Ross] Exactement !
+
+40
+00:02:25,405 --> 00:02:30,367
+[Phoebe] Oh, en cela dit, vous vous rendez compte qu'elle va regarder cette vidéo sur un poste de télé qui n'a pas encore été inventé ?
+
+41
+00:02:30,727 --> 00:02:31,947
+[Phoebe] Oh !
+
+42
+00:02:31,967 --> 00:02:36,008
+[Phoebe] Avec des copains qui, pour l'instant, ne sont encore que des petits bébés ?
+
+43
+00:02:36,028 --> 00:02:41,390
+[Phoebe] Et qu'elle habitera dans une ville qui flottera sur l'eau et qui aura été construite par les humains pour échapper au règne des fourmis ?
+
+44
+00:02:44,278 --> 00:02:47,841
+[Ross] Ah ben au moins t'as de l'espoir.
+
+45
+00:02:47,881 --> 00:02:49,522
+[Ross] Bon alors, Emma est réveillée ?
+
+46
+00:02:49,542 --> 00:02:51,624
+[Rachel] Non, elle fait sa sieste, mais ça ne va pas tarder.
+
+47
+00:02:51,644 --> 00:02:52,685
+[Ross] Ben, et où est Joey ?
+
+48
+00:02:52,705 --> 00:02:56,728
+[Rachel] C'est l'heure de la sieste, je viens de te dire.
+
+49
+00:02:56,748 --> 00:02:57,568
+[Ross] Ah, salut.
+
+50
+00:02:57,708 --> 00:02:58,809
+[Ross] Tiens, voilà tonton Joey.
+
+51
+00:02:58,829 --> 00:02:59,650
+[Ross] Salut.
+
+52
+00:02:59,690 --> 00:03:04,474
+[Ross] Tiens, dis quelques mots à Emma pour son 18e anniversaire.
+
+53
+00:03:04,514 --> 00:03:05,194
+[Joey] Désitance.
+
+54
+00:03:05,494 --> 00:03:07,936
+[Joey] Ah non, Joey, non !
+
+55
+00:03:07,976 --> 00:03:09,818
+[Joey] Ben quoi, pense un peu à ses copines ?
+
+56
+00:03:11,203 --> 00:03:13,104
+[Ross] Mais quand elles verront ça, toi, t'auras 52 ans.
+
+57
+00:03:13,144 --> 00:03:16,987
+[Joey] Et justement, je commencerai à songer à me caser.
+
+58
+00:03:17,007 --> 00:03:20,369
+[Rachel] Tiens, Joey, tu veux bien installer ça pour que tout le monde puisse poser son cadeau, s'il te plaît ?
+
+59
+00:03:20,990 --> 00:03:23,251
+[Joey] Oui, bien sûr.
+
+60
+00:03:23,271 --> 00:03:23,952
+[Phoebe] Mets-la par ici.
+
+61
+00:03:23,992 --> 00:03:25,173
+[Joey] Il fallait lui faire un cadeau.
+
+62
+00:03:25,833 --> 00:03:26,253
+[Phoebe] Ah oui ?
+
+63
+00:03:26,273 --> 00:03:27,054
+[Phoebe] Moi, j'ai fait une chanson.
+
+64
+00:03:28,120 --> 00:03:30,302
+[Joey] Comment j'aurais su qu'il fallait en faire un ?
+
+65
+00:03:30,322 --> 00:03:31,782
+[Phoebe] Joey, c'est l'anniversaire d'Emma.
+
+66
+00:03:31,882 --> 00:03:33,623
+[Joey] Oui, mais elle va seulement avoir un an.
+
+67
+00:03:33,644 --> 00:03:34,904
+[Joey] C'est pas utile.
+
+68
+00:03:34,924 --> 00:03:38,406
+[Joey] L'autre jour, elle a passé au moins une heure à se bidonner devant une tasse.
+
+69
+00:03:38,466 --> 00:03:42,429
+[Joey] Et une tasse toute simple, avec un petit Mowgli dessiné dessus dans une tenue de fermier.
+
+70
+00:03:42,469 --> 00:03:45,931
+[Joey] Il y a une grosse vache à côté de lui et la vache dit Mowgli.
+
+71
+00:03:45,951 --> 00:03:53,955
+[Joey] Mowgli.
+
+72
+00:03:53,975 --> 00:03:54,936
+[Joey] C'est vrai que c'est marrant.
+
+73
+00:03:56,344 --> 00:03:56,544
+[Chandler] Salut !
+
+74
+00:03:56,564 --> 00:03:56,744
+[Chandler] Salut !
+
+75
+00:03:56,924 --> 00:03:59,305
+[Chandler] Salut les gars !
+
+76
+00:03:59,345 --> 00:04:00,605
+[Chandler] Où est la petite vieillarde ?
+
+77
+00:04:00,645 --> 00:04:01,885
+[Rachel] Elle est encore en train de dormir.
+
+78
+00:04:02,485 --> 00:04:07,446
+[Chandler] Ah oui, elle a dû passer la nuit debout, toute excitée, à l'idée de fêter son anniversaire.
+
+79
+00:04:07,486 --> 00:04:13,508
+[Rachel] Écoutez, je sais que vous aviez très envie d'aller dans le Vermont et que tout ça n'a aucune importance à vos yeux, mais pour nous ça en a, vous comprenez ?
+
+80
+00:04:13,528 --> 00:04:16,168
+[Rachel] Emma ne fêtera plus jamais son premier anniversaire.
+
+81
+00:04:16,188 --> 00:04:16,668
+[Monica] Tu as raison.
+
+82
+00:04:16,928 --> 00:04:18,209
+[Monica] Oui, oui, excuse-nous.
+
+83
+00:04:18,249 --> 00:04:20,269
+[Monica] Alors, allez maintenant, on la réveille et on commence à faire la fête ?
+
+84
+00:04:20,649 --> 00:04:21,049
+[Monica] Ouais.
+
+85
+00:04:21,069 --> 00:04:23,230
+[Rachel] Non, elle a assez mal dormi la nuit dernière, je vais pas la réveiller.
+
+86
+00:04:23,250 --> 00:04:24,510
+[Monica] Attends, tu te fous de moi, Green ?
+
+87
+00:04:29,982 --> 00:04:31,883
+[Rachel] Salut !
+
+88
+00:04:31,903 --> 00:04:33,124
+[Rachel] Je suis contente que vous soyez là.
+
+89
+00:04:33,144 --> 00:04:36,166
+[Ross] Je n'arrive pas à croire que ça fasse déjà un an.
+
+90
+00:04:36,186 --> 00:04:38,348
+[Joey] Je me rappelle ton premier anniversaire, Monica.
+
+91
+00:04:38,368 --> 00:04:51,016
+[Joey] Ross était tellement jaloux de l'attention que nous t'accordions tous les deux qu'il avait tiré avec une telle force sur ses testicules qu'on avait dû l'emmener d'urgence à l'hôpital, le pauvre.
+
+92
+00:04:51,056 --> 00:04:53,138
+[Ross] Voilà une chose sur ton papa que tu ignorais.
+
+93
+00:04:55,026 --> 00:04:58,088
+[Joey] Oh, monsieur et madame Geller, donnez-moi ça, je vais vous débarrasser.
+
+94
+00:04:58,128 --> 00:04:58,709
+[Joey] Je vous remercie.
+
+95
+00:04:59,309 --> 00:05:01,510
+[Joey] Oh, ben, dites donc, c'est chouette, hein ?
+
+96
+00:05:01,530 --> 00:05:03,412
+[Joey] Nous voilà une nouvelle fois réunis.
+
+97
+00:05:03,432 --> 00:05:05,013
+[Joey] Vous savez ce qui serait marrant ?
+
+98
+00:05:05,033 --> 00:05:11,357
+[Joey] C'est qu'on offre ce beau gros cadeau à Emma de notre part à tous les trois.
+
+99
+00:05:11,397 --> 00:05:18,682
+[Monica] Vous êtes lequel, déjà ?
+
+100
+00:05:18,702 --> 00:05:20,183
+[Monica] Je reviens pas qu'elle soit pas encore éveillée.
+
+101
+00:05:20,203 --> 00:05:21,464
+[Chandler] Ben oui, mais qu'est-ce que tu veux y faire ?
+
+102
+00:05:23,913 --> 00:05:24,813
+[Monica] J'ai un plan.
+
+103
+00:05:24,873 --> 00:05:25,754
+[Charlie] Écoute-moi bien.
+
+104
+00:05:25,774 --> 00:05:31,556
+[Charlie] Dans deux minutes, je vais te balancer ce plat de tomates mozzarella dans les côtes et ça va te faire mal.
+
+105
+00:05:31,576 --> 00:05:33,017
+[Monica] Toi, tu vas te mettre à hurler.
+
+106
+00:05:33,037 --> 00:05:35,698
+[Monica] Ça devrait la réveiller.
+
+107
+00:05:35,718 --> 00:05:39,159
+[Chandler] Je ne vais pas dans le Vermont avec cette Monica, là.
+
+108
+00:05:39,179 --> 00:05:41,480
+[Chandler] Dis donc, Phoebe, écoute-moi.
+
+109
+00:05:41,500 --> 00:05:46,222
+[Joey] Je me disais que comme toi, tu fais une chanson, je pouvais lui faire quelque chose aussi en utilisant mes talents.
+
+110
+00:05:46,242 --> 00:05:48,243
+[Phoebe] Tu veux dire que tu vas la draguer ?
+
+111
+00:05:50,763 --> 00:05:53,685
+[Joey] Non, non, non, je parle de mes talents d'acteur.
+
+112
+00:05:53,725 --> 00:05:59,529
+[Joey] Oui, disons que je pourrais peut-être lui faire une lecture d'un de ses bouquins en y mettant le ton.
+
+113
+00:05:59,609 --> 00:06:03,172
+[Phoebe] Ou tu peux aussi planter une fourchette dans une pomme.
+
+114
+00:06:03,212 --> 00:06:04,953
+[Joey] Je suis certain qu'elle va adorer ça.
+
+115
+00:06:04,973 --> 00:06:06,834
+[Rachel] Qu'est-ce qu'elle peut adorer, ma fille ?
+
+116
+00:06:06,854 --> 00:06:07,655
+[Joey] Ben, mon petit cadeau.
+
+117
+00:06:07,875 --> 00:06:09,216
+[Rachel] Qu'est-ce que tu vas lui offrir ?
+
+118
+00:06:09,236 --> 00:06:11,197
+[Joey] Disons qu'on lui prépare des petits spectacles.
+
+119
+00:06:11,217 --> 00:06:12,398
+[Phoebe] Mais bien séparés, les spectacles.
+
+120
+00:06:12,418 --> 00:06:13,259
+[Joey] Mais de qualité égale.
+
+121
+00:06:14,878 --> 00:06:16,119
+[Rachel] Oui, je trouve ça génial.
+
+122
+00:06:16,139 --> 00:06:18,100
+[Rachel] Vous voulez que je vous dise ?
+
+123
+00:06:18,120 --> 00:06:24,344
+[Rachel] Comme les gens commencent à être légèrement énervés parce qu'Emma a quelques difficultés à se réveiller, vous ne voudriez pas faire vos petits spectacles tout de suite ?
+
+124
+00:06:24,404 --> 00:06:24,864
+[Rachel] Ah si, oui.
+
+125
+00:06:25,205 --> 00:06:26,265
+[Joey] D'accord.
+
+126
+00:06:26,305 --> 00:06:27,346
+[Rachel] Génial.
+
+127
+00:06:27,366 --> 00:06:30,028
+[Rachel] Bon allez, écoutez tous, on va commencer la fête maintenant.
+
+128
+00:06:30,068 --> 00:06:33,170
+[Rachel] Joey et Phoebe ont mis sur pied un petit spectacle rien que pour nous.
+
+129
+00:06:33,210 --> 00:06:33,730
+[Phoebe] Très bien.
+
+130
+00:06:33,770 --> 00:06:34,571
+[Phoebe] Ça va être chouette.
+
+131
+00:06:34,591 --> 00:06:37,432
+[Phoebe] Tu te sens pas un peu gêné de te lancer devant eux sans avoir rien préparé ?
+
+132
+00:06:37,813 --> 00:06:41,135
+[Joey] Arrête, je fais ça toutes les semaines avec trois caméras braquées sur moi et une équipe qui m'attend.
+
+133
+00:06:44,103 --> 00:06:46,765
+[Rachel] Alors Joey, qu'est-ce que tu nous as réservé ?
+
+134
+00:06:46,785 --> 00:06:51,948
+[Joey] Je vais vous faire une lecture un peu théâtralisée et scénique de l'un des livres d'Emma.
+
+135
+00:06:51,988 --> 00:06:53,308
+[Rachel] D'accord.
+
+136
+00:06:53,348 --> 00:06:54,849
+[Joey] Quel livre ?
+
+137
+00:06:54,869 --> 00:06:58,231
+[Joey] Disons, un de ses préférés.
+
+138
+00:06:58,271 --> 00:07:02,313
+[Joey] J'ai su vaincre l'abattement ou comment venir à bout de la dépression post-part...
+
+139
+00:07:02,374 --> 00:07:07,036
+[Joey] Oh non !
+
+140
+00:07:07,056 --> 00:07:08,217
+[Joey] Je t'aimerai éternellement.
+
+141
+00:07:11,235 --> 00:07:14,177
+[Joey] Je t'aimerai éternellement par Robert Munch.
+
+142
+00:07:14,197 --> 00:07:17,980
+[Joey] Publié aux éditions de La Luciole et imprimé au Mexique.
+
+143
+00:07:24,567 --> 00:07:33,455
+[Joey] Une mère tenait son petit bébé dans les bras et elle le berçait doucement d'avant en arrière, d'avant en arrière, d'avant en arrière.
+
+144
+00:07:33,495 --> 00:07:43,403
+[Joey] Et tout en étreignant son enfant, elle chantait « Je t'aimerai éternellement et tu seras toujours mon amour jusqu'au dernier de mes jours.
+
+145
+00:07:43,443 --> 00:07:45,845
+[Joey] Mon bébé, toi ma chère ».
+
+146
+00:07:46,957 --> 00:07:50,941
+[Joey] Et pendant qu'ils la berçaient, ils chantaient, je t'aimerai éternellement.
+
+147
+00:07:50,981 --> 00:08:04,133
+[Joey] Et tu seras toujours mon amour, jusqu'au dernier de mes jours, mon bébé, toi ma chère.
+
+148
+00:08:04,173 --> 00:08:05,695
+[Monica] C'était merveilleux.
+
+149
+00:08:05,715 --> 00:08:09,218
+[Ross] Merci mille fois pour ce cadeau sombre.
+
+150
+00:08:09,258 --> 00:08:11,080
+[Ross] Je n'étais pas prêt à entendre ça aujourd'hui.
+
+151
+00:08:13,945 --> 00:08:15,325
+[Ross] C'était bien, hein ?
+
+152
+00:08:15,345 --> 00:08:15,946
+[Ross] Vraiment bien.
+
+153
+00:08:15,986 --> 00:08:17,326
+[Phoebe] Oh, Phoebe, excusez-moi.
+
+154
+00:08:17,366 --> 00:08:19,167
+[Rachel] Phoebe nous a préparé quelque chose, elle aussi.
+
+155
+00:08:19,227 --> 00:08:21,747
+[Phoebe] Oui, en effet, j'ai écrit une chanson pour Emma.
+
+156
+00:08:21,767 --> 00:08:23,968
+[Phoebe] De mon cœur vers le sien.
+
+157
+00:08:23,988 --> 00:08:32,651
+[Phoebe] Parce qu'il n'est pas de plus grand cadeau que d'offrir de la musique.
+
+158
+00:08:32,731 --> 00:08:36,132
+[Phoebe] Emma, ton nom donne des crampes d'estomac.
+
+159
+00:08:36,811 --> 00:08:39,212
+[Phoebe] Car rien ne rime avec Emma.
+
+160
+00:08:39,232 --> 00:08:40,753
+[Phoebe] Même pas le comédien Richard Crane.
+
+161
+00:08:40,793 --> 00:08:43,394
+[Phoebe] Ah oui, il jouait le commandant, un héros de Rambo.
+
+162
+00:08:43,435 --> 00:08:52,179
+[Phoebe] Très bon anniversaire, Emma.
+
+163
+00:08:52,199 --> 00:08:54,901
+[Phoebe] C'est fini ?
+
+164
+00:08:54,921 --> 00:08:56,862
+[Phoebe] Non, bien sûr que non.
+
+165
+00:08:56,902 --> 00:09:02,725
+[Phoebe] Non, je vous ai aussi, comment dire, préparé une lecture.
+
+166
+00:09:02,745 --> 00:09:04,806
+[Phoebe] Le sexe dans la vie de la mère célibataire.
+
+167
+00:09:07,270 --> 00:09:12,173
+[Joey] Comment réussir à trouver son plancher ?
+
+168
+00:09:12,213 --> 00:09:13,294
+[Joey] Bonjour, Emma.
+
+169
+00:09:13,314 --> 00:09:14,975
+[Joey] Joyeux anniversaire pour tes 18 ans.
+
+170
+00:09:15,015 --> 00:09:17,036
+[Chandler] Oui, aujourd'hui, ça nous paraît vraiment loin.
+
+171
+00:09:17,056 --> 00:09:18,117
+[Chandler] C'est dans 17 ans.
+
+172
+00:09:18,157 --> 00:09:23,340
+[Joey] Oui, tu seras devenue une grande fille et ton grand-père et moi en...
+
+173
+00:09:23,360 --> 00:09:26,182
+[Joey] Peut-être que ton grand-père et moi, nous ne saurons plus de ce monde.
+
+174
+00:09:26,202 --> 00:09:27,203
+[Chandler] C'est juste.
+
+175
+00:09:27,223 --> 00:09:31,205
+[Chandler] Ce message te parviendrait donc de par-delà notre tombeau, Emma.
+
+176
+00:09:31,245 --> 00:09:34,207
+[Joey] Oui, il y a des chances parce que mes parents sont morts très jeunes.
+
+177
+00:09:34,267 --> 00:09:36,409
+[Joey] Et que mon cholestérol commence à battre des records.
+
+178
+00:09:39,032 --> 00:09:42,595
+[Joey] Et n'oublie pas, Emma, les crises cardiaques touchent aussi de nombreuses femmes.
+
+179
+00:09:42,615 --> 00:09:42,995
+[Joey] Bon, coupé.
+
+180
+00:09:43,115 --> 00:09:44,976
+[Ross] Bien, très bien.
+
+181
+00:09:44,996 --> 00:09:49,039
+[Ross] C'était vraiment, oui, enfin, je dirais, voilà.
+
+182
+00:09:49,059 --> 00:09:51,901
+[Rachel] Ross, tu penseras aussi à faire un plan du gâteau d'Emma.
+
+183
+00:09:51,941 --> 00:09:52,842
+[Rachel] La boîte est dans le frigo.
+
+184
+00:09:52,862 --> 00:09:53,623
+[Ross] Oui, tout de suite.
+
+185
+00:09:53,803 --> 00:09:54,964
+[Rachel] Tu vas voir, tu vas l'adorer.
+
+186
+00:09:54,984 --> 00:09:58,006
+[Rachel] Je l'ai acheté dans une pâtisserie du New Jersey, chez Carinos.
+
+187
+00:09:58,026 --> 00:10:01,629
+[Monica] C'est pas vrai, c'est le pâtissier qui fait le meilleur glaçage que je connaisse.
+
+188
+00:10:01,649 --> 00:10:03,330
+[Monica] Quand j'étais gamine, j'y allais en stop.
+
+189
+00:10:06,164 --> 00:10:14,206
+[Rachel] Bon enfin bref, aujourd'hui ils font de fantastiques gâteaux d'un nouveau genre qui ont tous des formes différentes et si tu leur apportes une photo, ils te la reproduisent en sucre glace.
+
+190
+00:10:14,246 --> 00:10:15,766
+[Monica] Et toi t'en as apporté une d'Emma ?
+
+191
+00:10:15,866 --> 00:10:18,567
+[Monica] Ouais, sur un gâteau qui a la forme d'un lapin.
+
+192
+00:10:18,587 --> 00:10:25,909
+[Ross] Dis donc Rachel, est-ce que par hasard ton pâtissier si génial ferait aussi des petits gâteaux de forme érotique ?
+
+193
+00:10:25,929 --> 00:10:28,830
+[Ross] Le genre qu'on offre pour enterrer une vie de jeune fille.
+
+194
+00:10:28,850 --> 00:10:30,310
+[Rachel] Mais attends, qu'est-ce que tu me racontes ?
+
+195
+00:10:30,350 --> 00:10:30,630
+[SPEAKER_UNKNOWN] Ah !
+
+196
+00:10:30,650 --> 00:10:31,470
+[Phoebe] Mon Dieu !
+
+197
+00:10:31,490 --> 00:10:33,171
+[Rachel] Ils ont mis la photo de mon bébé sur une grosse bite !
+
+198
+00:10:37,583 --> 00:10:40,665
+[Phoebe] Voilà ce que j'appelle une fête.
+
+199
+00:10:40,705 --> 00:10:42,546
+[Rachel] Oh non, mais ça va, arrêtez, c'était pas drôle.
+
+200
+00:10:42,566 --> 00:10:45,428
+[Rachel] Enfin, si j'avais voulu que ce gâteau soit aussi lamentable, je l'aurais fait toute seule.
+
+201
+00:10:45,488 --> 00:10:50,150
+[Joey] Euh, j'ai quand même le droit de dire qu'il a l'air très appétissant.
+
+202
+00:10:53,232 --> 00:10:55,554
+[Chandler] Jacques, tu as vu ça ?
+
+203
+00:10:55,574 --> 00:10:57,395
+[Chandler] Je vois très bien à quoi ça te fait penser.
+
+204
+00:10:57,415 --> 00:11:03,018
+[Chandler] La ressemblance est étrange, c'est vrai.
+
+205
+00:11:03,038 --> 00:11:06,160
+[Ross] Quant à moi, je suis à deux doigts de me remettre à me tripoter les testicules.
+
+206
+00:11:08,804 --> 00:11:10,145
+[Rachel] Non, non, du tout.
+
+207
+00:11:10,165 --> 00:11:11,766
+[Rachel] Ce n'est pas ce que je vous avais commandé.
+
+208
+00:11:11,826 --> 00:11:17,269
+[Rachel] Écoutez, je suis allée jusque dans le New Jersey de façon à avoir le gâteau qui me plaisait pour l'anniversaire de ma fille.
+
+209
+00:11:17,309 --> 00:11:19,851
+[Rachel] Et ce que je veux maintenant, c'est un gâteau en forme de lapin.
+
+210
+00:11:19,871 --> 00:11:26,815
+[Ross] Demande-leur si ça n'irait pas plus vite si on enlevait le visage d'Emma de sur le pénis afin qu'eux puissent le remettre sur le lapin.
+
+211
+00:11:26,835 --> 00:11:28,356
+[Ross] Sorti du contexte, c'est monstrueux.
+
+212
+00:11:28,396 --> 00:11:32,278
+[Rachel] Oh, ben, vous inquiétez pas.
+
+213
+00:11:32,298 --> 00:11:34,460
+[Rachel] C'est moi qui vais vous rapporter ce gâteau en personne.
+
+214
+00:11:34,480 --> 00:11:36,061
+[Rachel] Je n'ai vraiment pas envie de l'avoir chez moi.
+
+215
+00:11:36,161 --> 00:11:37,942
+[Joey] Ah, mais ça me trouble !
+
+216
+00:11:40,026 --> 00:11:43,849
+[Rachel] Oui, oui, je veux toujours la photo de ma fille dessus, mais je veux ce qui était convenu.
+
+217
+00:11:43,869 --> 00:11:46,231
+[Rachel] Un lapin jaune avec un glaçage au chocolat et des noix.
+
+218
+00:11:46,271 --> 00:11:53,877
+[Chandler] Au moins, il y avait les noix, c'est déjà ça.
+
+219
+00:11:53,898 --> 00:11:58,481
+[Ross] C'est vraiment gentil à toi d'avoir prêté ta voiture à Rachel pour qu'elle puisse reporter le gâteau.
+
+220
+00:11:58,501 --> 00:12:01,384
+[Monica] C'était vraiment gentil à elle de me tirer les cheveux pour me faire lâcher les clés.
+
+221
+00:12:02,706 --> 00:12:08,831
+[Ross] Ah oui, je me dis que tant que vous ne faites rien, on pourrait filmer votre message pour Emma pour son 18e anniversaire.
+
+222
+00:12:08,851 --> 00:12:09,812
+[Ross] Bon, allez.
+
+223
+00:12:09,832 --> 00:12:12,794
+[Chandler] Salut Emma, on est en 2020 aujourd'hui.
+
+224
+00:12:12,834 --> 00:12:17,758
+[Chandler] Alors comme ça, tu viens de te réveiller.
+
+225
+00:12:17,818 --> 00:12:20,480
+[Monica] On est à ta Monica et tonton Chandler comme tu le vois.
+
+226
+00:12:20,520 --> 00:12:25,925
+[Monica] Tu as peut-être du mal à nous reconnaître parce que nous n'avons pas parlé à tes parents depuis ton tout premier anniversaire.
+
+227
+00:12:25,945 --> 00:12:31,289
+[Chandler] Nous étions mariés à l'époque, mais comme nous avons raté un week-end à la campagne, les choses se sont dégradées à la suite de ça.
+
+228
+00:12:31,349 --> 00:12:32,190
+[Chandler] Eh oui, à cause de toi.
+
+229
+00:12:33,955 --> 00:12:36,977
+[Chandler] Joyeux anniversaire.
+
+230
+00:12:36,997 --> 00:12:39,439
+[Monica] Bon, Rachel nous avait promis que ça serait fini à cette heure-ci.
+
+231
+00:12:39,459 --> 00:12:41,880
+[Monica] Nous, il va falloir qu'on songe à sauver si on veut aller dans le Vermont.
+
+232
+00:12:41,960 --> 00:12:44,362
+[Chandler] Ouais, j'ai téléphoné, le dernier train part dans une demi-heure.
+
+233
+00:12:44,402 --> 00:12:46,323
+[Phoebe] Et moi, je dois aller faire un massage à un client.
+
+234
+00:12:46,343 --> 00:12:49,065
+[Ross] Non, allez, soyez sympa, attendez encore un petit peu.
+
+235
+00:12:49,085 --> 00:12:51,927
+[Ross] Je vous promets que Rachel devrait arriver dans quelques minutes.
+
+236
+00:12:51,947 --> 00:12:53,828
+[Ross] Monica, pense au fameux glaçage.
+
+237
+00:12:55,670 --> 00:12:56,950
+[Monica] Bon, ça va, encore cinq minutes.
+
+238
+00:12:56,970 --> 00:13:00,373
+[Monica] Merci.
+
+239
+00:13:00,433 --> 00:13:02,234
+[Ross] Allô ?
+
+240
+00:13:02,274 --> 00:13:03,315
+[Ross] Oh non, qu'est-ce qui s'est passé ?
+
+241
+00:13:04,232 --> 00:13:07,113
+[Ross] Oui, d'accord, d'accord, mais dis-moi où t'es.
+
+242
+00:13:07,133 --> 00:13:09,593
+[Ross] Très bien, j'arrive tout de suite.
+
+243
+00:13:09,633 --> 00:13:10,033
+[Ross] Quoi ?
+
+244
+00:13:10,073 --> 00:13:12,374
+[Chandler] Emma vient de se réveiller ?
+
+245
+00:13:12,394 --> 00:13:14,435
+[Ross] Non, Rachel s'est fait arrêter pour excès de vitesse.
+
+246
+00:13:14,455 --> 00:13:16,995
+[Ross] Elle n'a pas pris son permis, il faut que je lui apporte.
+
+247
+00:13:17,015 --> 00:13:19,316
+[Phoebe] Bon, si toi tu t'en vas, moi je me sauve aussi.
+
+248
+00:13:19,376 --> 00:13:22,397
+[Monica] Ah non, mais si jamais quelqu'un doit partir ici, c'est nous.
+
+249
+00:13:22,417 --> 00:13:24,017
+[Monica] Ça fait plus longtemps qu'on se plaint d'attendre.
+
+250
+00:13:25,289 --> 00:13:27,971
+[Ross] Non, mais attendez, vous n'avez pas le droit de vous en aller maintenant.
+
+251
+00:13:28,011 --> 00:13:30,934
+[Ross] Rachel se sentait suffisamment mal à cause de la forme du gâteau.
+
+252
+00:13:30,954 --> 00:13:34,056
+[Ross] Vous imaginez ce qu'elle va éprouver quand elle reviendra et que vous serez tous partis ?
+
+253
+00:13:34,076 --> 00:13:36,078
+[Chandler] Non, on n'imagine pas et tu nous le raconteras plus tard.
+
+254
+00:13:38,239 --> 00:13:40,301
+[Ross] Joey, c'est toi le responsable maintenant.
+
+255
+00:13:40,321 --> 00:13:45,185
+[Ross] Tu vas t'assurer que personne ne déserte.
+
+256
+00:13:45,205 --> 00:13:46,246
+[Joey] Message reçu.
+
+257
+00:13:46,286 --> 00:13:47,507
+[Joey] Où est-ce que tu vas, toi ?
+
+258
+00:13:47,527 --> 00:13:49,108
+[Chandler] Faire un tour aux toilettes.
+
+259
+00:13:49,148 --> 00:13:52,511
+[Joey] Très bien, alors les autres, vous vous mettez à l'aise parce qu'on va devoir rester là pendant...
+
+260
+00:13:53,699 --> 00:13:55,320
+[Joey] Et une seconde, il y a une fenêtre dans les toilettes.
+
+261
+00:13:55,360 --> 00:13:59,564
+[Phoebe] Ah non, il s'en tirera pas aussi facilement.
+
+262
+00:13:59,584 --> 00:14:01,605
+[Chandler] Non mais ça va pas, qu'est-ce que vous faites, bande de voyeurs ?
+
+263
+00:14:01,625 --> 00:14:09,331
+[Chandler] Tiens, arrivez !
+
+264
+00:14:09,391 --> 00:14:12,834
+[Joey] Il y avait pas la photo d'Emma sur celui-là ?
+
+265
+00:14:12,874 --> 00:14:13,575
+[Joey] Non, effectivement.
+
+266
+00:14:13,595 --> 00:14:13,675
+[Joey] Non.
+
+267
+00:14:15,509 --> 00:14:16,829
+[Joey] Bon, nous, il va falloir qu'on y aille.
+
+268
+00:14:16,889 --> 00:14:17,870
+[Joey] Il se fait tard.
+
+269
+00:14:17,910 --> 00:14:20,170
+[Joey] Jack n'a plus le droit de conduire la nuit depuis quelque temps.
+
+270
+00:14:20,210 --> 00:14:21,591
+[Chandler] Il n'arrive pas à rester dans sa fille.
+
+271
+00:14:21,611 --> 00:14:25,652
+[Chandler] Oui, l'hiver dernier, je me suis retrouvé sur le gazon d'une paroisse après avoir traversé une crèche.
+
+272
+00:14:25,672 --> 00:14:32,233
+[Chandler] Tout le monde a pensé que c'était du satanisme.
+
+273
+00:14:32,293 --> 00:14:34,194
+[Joey] Eh bien, ça nous a fait plaisir de vous voir.
+
+274
+00:14:34,334 --> 00:14:34,834
+[Joey] À bientôt.
+
+275
+00:14:34,914 --> 00:14:36,515
+[Joey] Au revoir, chérie.
+
+276
+00:14:36,535 --> 00:14:37,055
+[Joey] Bonne soirée.
+
+277
+00:14:37,095 --> 00:14:37,795
+[Phoebe] Bonsoir.
+
+278
+00:14:37,815 --> 00:14:38,195
+[Joey] Bon retour.
+
+279
+00:14:39,760 --> 00:14:41,621
+[Phoebe] Et enfin, pourquoi tu les as laissés partir ?
+
+280
+00:14:41,661 --> 00:14:43,301
+[Joey] Attends, je veux pas me fâcher avec Jack.
+
+281
+00:14:43,321 --> 00:14:46,082
+[Joey] C'est un type bien qui s'est battu pour notre pays.
+
+282
+00:14:46,122 --> 00:14:47,263
+[Monica] Pour notre pays ?
+
+283
+00:14:47,303 --> 00:14:51,204
+[Monica] Il se fait passer pour un mormon pour ne pas aller en Corée.
+
+284
+00:14:51,264 --> 00:14:53,245
+[Joey] Alors ça suffit, il aura été le dernier à sortir.
+
+285
+00:14:53,265 --> 00:14:54,325
+[Chandler] Tous les autres, je les enferme.
+
+286
+00:14:55,386 --> 00:14:56,146
+[Chandler] Voilà.
+
+287
+00:14:56,166 --> 00:14:58,727
+[Chandler] Tu sais qu'on peut les tourner dans l'autre sens dès qu'on voudra sortir.
+
+288
+00:15:00,267 --> 00:15:02,088
+[Joey] Ah, j'avais oublié que t'avais vécu ici.
+
+289
+00:15:07,760 --> 00:15:08,760
+[Joey] Allô ?
+
+290
+00:15:08,780 --> 00:15:09,921
+[Joey] Joey, c'est Estelle.
+
+291
+00:15:09,961 --> 00:15:11,461
+[Joey] Tiens.
+
+292
+00:15:11,521 --> 00:15:14,122
+[Joey] Alors, comment s'est passée ton audition aujourd'hui ?
+
+293
+00:15:14,142 --> 00:15:15,222
+[Joey] Quelle audition ?
+
+294
+00:15:15,282 --> 00:15:17,063
+[Monica] Eh bien, celle dont je t'ai parlé il y a une semaine.
+
+295
+00:15:17,703 --> 00:15:23,424
+[Joey] Mais vous ne m'avez jamais parlé d'une audition.
+
+296
+00:15:23,484 --> 00:15:25,205
+[Monica] Eh bien, je vais recommencer.
+
+297
+00:15:25,225 --> 00:15:28,906
+[Monica] Je viens de recevoir un coup de fil pour que tu ailles auditionner.
+
+298
+00:15:28,946 --> 00:15:30,726
+[Monica] Je pense que tu es encore dans les temps.
+
+299
+00:15:30,786 --> 00:15:35,328
+[Monica] Il faut que tu ailles à l'Astor Théâtre et ce qu'ils veulent, c'est que tu passes un monologue.
+
+300
+00:15:35,428 --> 00:15:36,388
+[Joey] Un monologue ?
+
+301
+00:15:36,408 --> 00:15:36,828
+[Joey] Mais j'en ai...
+
+302
+00:15:40,998 --> 00:15:41,718
+[Joey] J'ai ce qu'il faut.
+
+303
+00:15:41,738 --> 00:15:46,761
+[Joey] Bon, alors, il faut que je me sauve.
+
+304
+00:15:46,781 --> 00:15:47,621
+[Phoebe] Comment ça ?
+
+305
+00:15:47,641 --> 00:15:52,443
+[Phoebe] Non, attends, tu vas pas partir alors que moi j'ai un massage et que le client va être devant la porte dans deux minutes.
+
+306
+00:15:52,483 --> 00:15:55,625
+[Phoebe] Oui, et bien nous on a payé une chambre dans laquelle on devrait déjà être à l'heure qu'il est.
+
+307
+00:15:55,645 --> 00:15:57,526
+[Phoebe] Oui, non, attendez une seconde.
+
+308
+00:15:57,586 --> 00:15:59,366
+[Phoebe] On n'est pas obligés de rester tous avec Emma.
+
+309
+00:16:00,687 --> 00:16:03,108
+[Phoebe] Oui, alors comme je suis seule qui vient de le dire, j'ai le droit d'y aller.
+
+310
+00:16:03,148 --> 00:16:05,809
+[Monica] Non, une seconde, une seconde.
+
+311
+00:16:05,869 --> 00:16:08,771
+[Monica] On va trouver un moyen impartial de décider de qui va rester.
+
+312
+00:16:08,791 --> 00:16:08,931
+[Monica] Non !
+
+313
+00:16:09,681 --> 00:16:11,021
+[Joey] Ça y est, je sais.
+
+314
+00:16:11,041 --> 00:16:11,662
+[Joey] Voilà.
+
+315
+00:16:11,682 --> 00:16:16,143
+[Joey] Tout le monde choisit un nombre entre 1 et 10 et celui qui a le nombre le plus élevé part en premier.
+
+316
+00:16:19,084 --> 00:16:20,225
+[Phoebe] Alors je dis 10.
+
+317
+00:16:20,245 --> 00:16:21,905
+[Joey] Bien, Monica choisit 10, je dis 9.
+
+318
+00:16:21,965 --> 00:16:24,326
+[Phoebe] Et vous ?
+
+319
+00:16:24,346 --> 00:16:27,167
+[Phoebe] Non, moi je suggère qu'on tire à la courte paille.
+
+320
+00:16:27,207 --> 00:16:29,127
+[Joey] On peut aussi le faire à pile ou face, ça multiplie.
+
+321
+00:16:29,147 --> 00:16:30,248
+[Chandler] Je vous demande de vous arrêter.
+
+322
+00:16:30,268 --> 00:16:30,508
+[Chandler] D'accord.
+
+323
+00:16:31,272 --> 00:16:33,473
+[Monica] Attendez, qu'est-ce que vous pensez de ça ?
+
+324
+00:16:33,533 --> 00:16:35,853
+[Charlie] On a offert à Emma des jouets qui marchent tout seuls.
+
+325
+00:16:35,873 --> 00:16:39,414
+[Monica] Alors on pourrait organiser une course et celui qui arrive le dernier reste ici.
+
+326
+00:16:39,454 --> 00:16:41,835
+[Monica] Oui, d'accord, on fait ça.
+
+327
+00:16:41,855 --> 00:16:44,296
+[Chandler] Ça a l'air nettement plus drôle que ce qu'on devait aller faire dans le Vermont.
+
+328
+00:16:44,936 --> 00:16:46,557
+[Monica] Allez, tout le monde choisit un jouet.
+
+329
+00:16:46,577 --> 00:16:47,617
+[Monica] D'accord.
+
+330
+00:16:47,637 --> 00:16:48,777
+[Chandler] Je vais prendre le dauphin.
+
+331
+00:16:48,797 --> 00:16:49,338
+[Chandler] Non, c'est un ours.
+
+332
+00:16:49,358 --> 00:16:50,478
+[Monica] Je suis toute excitée.
+
+333
+00:16:50,498 --> 00:16:50,838
+[Monica] Doucement.
+
+334
+00:16:52,514 --> 00:16:54,654
+[Monica] Bon, alors, Phoebe, tu prends l'ours.
+
+335
+00:16:54,694 --> 00:16:56,015
+[Monica] Joey, tu auras le robot.
+
+336
+00:16:56,055 --> 00:16:58,095
+[Monica] Et Chandler et moi, on prend le chien, d'accord ?
+
+337
+00:16:58,115 --> 00:17:02,576
+[Monica] Allez, la course, elle va se dérouler de là à là.
+
+338
+00:17:02,636 --> 00:17:05,957
+[Joey] Et je répète que celui qui arrive en dernier reste.
+
+339
+00:17:05,997 --> 00:17:07,997
+[Joey] Allons-y, mesdames et messieurs, remontez vos jouets.
+
+340
+00:17:08,037 --> 00:17:09,958
+[Chandler] Attention à vos marques.
+
+341
+00:17:09,998 --> 00:17:11,258
+[Joey] Prêts ?
+
+342
+00:17:11,278 --> 00:17:12,418
+[SPEAKER_UNKNOWN] Partez !
+
+343
+00:17:12,438 --> 00:17:13,619
+[Monica] Vas-y, vas-y !
+
+344
+00:17:13,679 --> 00:17:16,079
+[Monica] Allez !
+
+345
+00:17:16,139 --> 00:17:18,420
+[Monica] Il perd pas du temps à envoyer, toi !
+
+346
+00:17:24,328 --> 00:17:26,852
+[Monica] Mais c'est pas avec tes galifettes qu'on va gagner.
+
+347
+00:17:26,872 --> 00:17:27,854
+[Chandler] C'est moi qui t'ai acheté.
+
+348
+00:17:27,874 --> 00:17:31,620
+[Joey] Comment se fait-il que j'ai oublié que tu ne tiens rien à faire d'autre ?
+
+349
+00:17:31,640 --> 00:17:33,784
+[Joey] Bien joué, mon robot.
+
+350
+00:17:33,824 --> 00:17:35,106
+[Phoebe] Excellente course, mon Alan.
+
+351
+00:17:36,777 --> 00:17:37,897
+[Joey] Vous vous êtes bien défendus.
+
+352
+00:17:37,917 --> 00:17:38,158
+[Joey] Ciao.
+
+353
+00:17:38,198 --> 00:17:39,698
+[Monica] Ah oui, allez, à tout à l'heure.
+
+354
+00:17:39,718 --> 00:17:41,739
+[Monica] Non, non, non, une minute.
+
+355
+00:17:41,799 --> 00:17:43,320
+[Monica] On n'a pas perdu cette course.
+
+356
+00:17:43,340 --> 00:17:48,202
+[Monica] Le règlement stipulait que c'était celui qui franchissait le dernier et la ligne d'arrivée qui avait perdu.
+
+357
+00:17:48,242 --> 00:17:51,683
+[Monica] Notre chien n'a jamais franchi la ligne d'arrivée, donc on n'a pas perdu.
+
+358
+00:17:51,923 --> 00:17:58,506
+[Rachel] Ils sont plus là, chérie.
+
+359
+00:17:58,586 --> 00:18:00,307
+[Rachel] On n'a plus le temps d'aller à la pâtisserie.
+
+360
+00:18:00,347 --> 00:18:02,287
+[Rachel] On préfère entrer à la maison.
+
+361
+00:18:02,307 --> 00:18:03,488
+[Rachel] Tout le monde est déjà parti ?
+
+362
+00:18:05,493 --> 00:18:08,556
+[Rachel] Très bien, t'as qu'à dire à Emma qu'on arrive aussi vite que possible.
+
+363
+00:18:08,576 --> 00:18:12,480
+[Ross] Bye.
+
+364
+00:18:12,520 --> 00:18:13,341
+[Rachel] Rachel !
+
+365
+00:18:13,361 --> 00:18:18,886
+[Ross] Je comprends pas que tu t'es alignée, tu conduis bien pourtant.
+
+366
+00:18:18,946 --> 00:18:19,666
+[Rachel] Emma est réveillée.
+
+367
+00:18:20,827 --> 00:18:22,669
+[Rachel] Ah ouais ?
+
+368
+00:18:22,689 --> 00:18:24,191
+[Rachel] Ça m'énerve !
+
+369
+00:18:24,211 --> 00:18:27,834
+[Rachel] C'est son premier anniversaire, elle s'est réveillée et on n'est même pas là.
+
+370
+00:18:27,854 --> 00:18:30,537
+[Rachel] Tout le monde s'est tiré et on a toujours cet horrible gâteau dégoûtant.
+
+371
+00:18:31,138 --> 00:18:36,182
+[Ross] Attends, je pourrais peut-être arranger ça et essayer de le transformer en autre chose.
+
+372
+00:18:36,202 --> 00:18:37,703
+[Rachel] Ça ne sert plus à rien.
+
+373
+00:18:37,763 --> 00:18:40,225
+[Rachel] On l'a fiché par terre, son premier anniversaire.
+
+374
+00:18:40,285 --> 00:18:43,548
+[Rachel] Et pourtant, tu sais à quel point ce genre d'expérience est importante.
+
+375
+00:18:43,568 --> 00:18:48,932
+[Rachel] C'est crucial, si on s'en réfère à la couverture du bouquet que tu m'as offert.
+
+376
+00:18:48,952 --> 00:18:52,935
+[Ross] Dis-toi qu'elle ne s'en souviendra pas.
+
+377
+00:18:52,955 --> 00:18:55,597
+[Rachel] Peut-être.
+
+378
+00:18:55,617 --> 00:18:56,858
+[Rachel] Pourtant, j'avais...
+
+379
+00:18:56,878 --> 00:18:59,881
+[Rachel] Oui, enfin, je m'étais déjà fait une telle idée de ce que pouvait être cette journée.
+
+380
+00:19:01,512 --> 00:19:03,613
+[Rachel] Emma riait en éclats.
+
+381
+00:19:03,633 --> 00:19:07,874
+[Rachel] Tout le monde réuni autour de son gâteau et chantant joyeux anniversaire.
+
+382
+00:19:07,934 --> 00:19:09,354
+[Rachel] Et puis on aurait tous fait...
+
+383
+00:19:09,394 --> 00:19:10,995
+[Monica] Hé, regarde un peu où tu roules, espèce d'abruti !
+
+384
+00:19:11,015 --> 00:19:11,175
+[Monica] Oh là !
+
+385
+00:19:11,195 --> 00:19:18,377
+[Ross] Non, mais faut qu'ils apprennent !
+
+386
+00:19:18,417 --> 00:19:19,397
+[Ross] Regarde.
+
+387
+00:19:19,437 --> 00:19:19,957
+[Ross] Quoi ?
+
+388
+00:19:19,977 --> 00:19:20,337
+[Ross] C'est pas mal.
+
+389
+00:19:20,397 --> 00:19:24,138
+[Rachel] Oh, ça alors !
+
+390
+00:19:24,158 --> 00:19:25,479
+[Rachel] T'as réussi à le transformer en lapin ?
+
+391
+00:19:25,499 --> 00:19:27,279
+[Ross] Mais comment est-ce que t'as fait ça ?
+
+392
+00:19:27,299 --> 00:19:30,040
+[Ross] Mais avec ces deux petites choses-là, j'ai fait les joues.
+
+393
+00:19:32,188 --> 00:19:36,452
+[Ross] Et ensuite, j'ai coupé ça en deux pour faire les oreilles.
+
+394
+00:19:36,592 --> 00:19:38,554
+[Rachel] Je dois t'avouer que tu m'impressionnes.
+
+395
+00:19:38,574 --> 00:19:40,856
+[Ross] Certains savent chanter, d'autres danser.
+
+396
+00:19:40,876 --> 00:19:43,779
+[Ross] Moi, en ce qui me concerne, je transforme les gâteaux phalliques en créatures des forêts.
+
+397
+00:19:46,642 --> 00:19:49,825
+[Monica] Tu vois, c'est une autre manière d'organiser le rangement de tes peluches.
+
+398
+00:19:49,845 --> 00:19:51,206
+[Chandler] Par leur taille.
+
+399
+00:19:51,266 --> 00:19:55,490
+[Chandler] Excuse-moi, c'est un jeu pour Emma ou pour Monica ?
+
+400
+00:19:55,550 --> 00:19:55,831
+[Chandler] Un jeu ?
+
+401
+00:19:57,552 --> 00:19:59,834
+[Chandler] Emma, tu sais que c'est ton anniversaire.
+
+402
+00:19:59,894 --> 00:20:01,935
+[Chandler] Aujourd'hui, tu as un an.
+
+403
+00:20:01,955 --> 00:20:02,836
+[Chandler] Tu as un an.
+
+404
+00:20:02,876 --> 00:20:04,638
+[Chandler] Aujourd'hui, tu es encore toute petite.
+
+405
+00:20:06,539 --> 00:20:10,662
+[Chandler] Elle a montré un doigt.
+
+406
+00:20:10,702 --> 00:20:13,104
+[Ross] Mais oui, c'est l'âge que tu as.
+
+407
+00:20:13,124 --> 00:20:14,285
+[Ross] C'est grâce à moi.
+
+408
+00:20:14,305 --> 00:20:19,089
+[Chandler] Je lui ai transmis le savoir que je possède.
+
+409
+00:20:19,149 --> 00:20:20,870
+[Chandler] Moi, j'en voudrais une.
+
+410
+00:20:20,950 --> 00:20:22,772
+[Chandler] Oui, moi aussi.
+
+411
+00:20:29,358 --> 00:20:32,940
+[Chandler] Plus personne, on n'a qu'à piquer celle-là.
+
+412
+00:20:32,960 --> 00:20:34,100
+[Monica] Oui, et on fonce au Canada.
+
+413
+00:20:34,120 --> 00:20:35,021
+[Chandler] Non, je plaisantais.
+
+414
+00:20:35,041 --> 00:20:38,343
+[Phoebe] Non, pas moi, on y va.
+
+415
+00:20:38,363 --> 00:20:40,404
+[Phoebe] Ça y est, est-ce que Ross et Rachel sont revenus ?
+
+416
+00:20:40,424 --> 00:20:41,404
+[Chandler] Non, pas encore.
+
+417
+00:20:41,464 --> 00:20:43,505
+[Phoebe] Ah, tant mieux, j'ai pas raté la fête.
+
+418
+00:20:43,525 --> 00:20:45,006
+[Monica] T'as déjà fini le massage de ton client ?
+
+419
+00:20:45,566 --> 00:20:48,468
+[Phoebe] Oh, j'étais tellement malheureuse de manquer ça que je vais donner un petit truc à boire.
+
+420
+00:20:48,508 --> 00:20:50,248
+[Phoebe] Oh, rien du tout.
+
+421
+00:20:50,309 --> 00:20:53,090
+[Phoebe] Il faut que je sois revenue là-bas d'ici cinq à six heures, ça devrait aller.
+
+422
+00:20:55,881 --> 00:20:59,503
+[Joey] Bon, alors, si Ross et Rachel demandent, j'ai pas bougé d'ici, moi.
+
+423
+00:20:59,643 --> 00:21:00,504
+[Joey] Je suis resté avec vous.
+
+424
+00:21:02,405 --> 00:21:06,068
+[Joey] Ah, moi, j'ai pas bougé d'ici.
+
+425
+00:21:06,108 --> 00:21:07,529
+[Ross] On vient de te voir rentrer devant nous.
+
+426
+00:21:07,549 --> 00:21:09,590
+[Ross] Tu nous as dépassés en montant les escaliers en courant.
+
+427
+00:21:11,146 --> 00:21:12,527
+[Rachel] Je m'en fiche que vous soyez partis.
+
+428
+00:21:12,547 --> 00:21:14,728
+[Rachel] Je suis surtout contente que vous soyez tous là maintenant.
+
+429
+00:21:14,748 --> 00:21:15,148
+[Rachel] Je vous remercie.
+
+430
+00:21:15,168 --> 00:21:16,288
+[Chandler] Allez, vite, entrez, approchez.
+
+431
+00:21:16,308 --> 00:21:17,869
+[Chandler] Vous allez voir ce qu'Emma sait faire.
+
+432
+00:21:17,889 --> 00:21:18,709
+[Chandler] Qu'est-ce que c'est ?
+
+433
+00:21:18,769 --> 00:21:22,250
+[Chandler] Emma, vas-y, dis-nous quel âge tu as aujourd'hui.
+
+434
+00:21:25,652 --> 00:21:27,413
+[Rachel] Oh, mais c'est très bien.
+
+435
+00:21:27,433 --> 00:21:29,373
+[Rachel] Tu sais déjà compter.
+
+436
+00:21:29,473 --> 00:21:33,415
+[Ross] Oh, mon Dieu, notre fille est un petit génie.
+
+437
+00:21:33,435 --> 00:21:34,915
+[Ross] Mais dans ce cas, ça veut dire qu'on part.
+
+438
+00:21:34,935 --> 00:21:37,256
+[Ross] Oh, mince.
+
+439
+00:21:37,276 --> 00:21:38,617
+[Ross] Je vais mettre une bougie sur le gâteau.
+
+440
+00:21:40,287 --> 00:21:41,928
+[Rachel] Oh, et qu'est-ce que je vois ?
+
+441
+00:21:41,968 --> 00:21:46,071
+[Rachel] Tu t'es amusée à mettre toutes tes petites peluches en ligne bien comme il faut.
+
+442
+00:21:46,091 --> 00:21:48,352
+[Rachel] Merci.
+
+443
+00:21:48,453 --> 00:21:50,854
+[Ross] Et voilà, j'apporte le gâteau.
+
+444
+00:21:50,914 --> 00:21:51,995
+[Ross] Oh !
+
+445
+00:21:52,055 --> 00:21:54,457
+[Ross] Emma face à son premier gâteau d'anniversaire.
+
+446
+00:21:54,537 --> 00:21:56,878
+[Ross] Oh !
+
+447
+00:21:56,918 --> 00:21:58,980
+[Ross] Allez, vas-y, ma puce, souffle ta bougie.
+
+448
+00:21:59,020 --> 00:22:00,921
+[Joey] Allez, vas-y, c'est facile.
+
+449
+00:22:00,941 --> 00:22:01,782
+[Joey] Tu vas y arriver.
+
+450
+00:22:01,802 --> 00:22:03,283
+[Rachel] Ça va pas, qu'est-ce que t'as ?
+
+451
+00:22:03,303 --> 00:22:05,224
+[Rachel] Non, non, ça va, c'est rien.
+
+452
+00:22:05,244 --> 00:22:07,986
+[Rachel] Ce sont des larmes de joie.
+
+453
+00:22:08,006 --> 00:22:09,407
+[Rachel] C'est exactement ce que je voulais.
+
+454
+00:22:11,337 --> 00:22:15,420
+[Joey] Hé, mais tu l'as transformé en lapin !
+
+455
+00:22:15,440 --> 00:22:15,680
+[Joey] Ben oui.
+
+456
+00:22:15,720 --> 00:22:21,684
+[Joey] Oh, moi, je vais avoir un problème, je le trouvais plus appétissant quand c'était un pénis.
+
+457
+00:22:22,504 --> 00:22:27,328
+[Ross] Bon, alors, t'es prête ?
+
+458
+00:22:27,388 --> 00:22:28,048
+[Rachel] Oui.
+
+459
+00:22:28,148 --> 00:22:29,569
+[Ross] Et...
+
+460
+00:22:29,589 --> 00:22:30,149
+[Ross] ça tourne.
+
+461
+00:22:30,189 --> 00:22:31,330
+[Rachel] On y va.
+
+462
+00:22:31,350 --> 00:22:32,311
+[Rachel] Salut, Emma.
+
+463
+00:22:32,331 --> 00:22:32,911
+[Rachel] Salut.
+
+464
+00:22:32,931 --> 00:22:38,135
+[Rachel] Voilà, ton premier anniversaire est terminé et on espère que tu...
+
+465
+00:22:38,175 --> 00:22:38,735
+[Ross] Allez, allez !
+
+466
+00:22:39,768 --> 00:22:40,869
+[Phoebe] Vas-y, vas-y, vas-y, vas-y !
+
+467
+00:22:40,929 --> 00:22:42,752
+[Phoebe] Allez, vas-y, espèce de bâtard !
