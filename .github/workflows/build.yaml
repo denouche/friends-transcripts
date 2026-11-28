@@ -35,11 +35,11 @@ jobs:
         run: |-
           make build
 
-      - name: Commit dist files
+      - name: Commit generated files
         run: |-
           git status -sb
-          git add dist
-          git commit -m'chore: update dist files [skip ci]'
+          git add generated
+          git commit -m'chore: update generated files [skip ci]'
           git push origin HEAD
 
 
