@@ -1,0 +1,3567 @@
+1
+00:00:02,107 --> 00:00:03,408
+[Joey] Dans l'épisode précédent...
+
+2
+00:00:03,488 --> 00:00:05,289
+[Phoebe] Ah, Erika, est-ce que ça va ?
+
+3
+00:00:05,309 --> 00:00:09,251
+[Phoebe] Ah ouais, j'ai peut-être un petit peu trop mangé, j'arrête pas d'avoir des maux d'estomac.
+
+4
+00:00:09,271 --> 00:00:11,133
+[Phoebe] Ça arrive et ça repart toutes les 3 ou 4 minutes.
+
+5
+00:00:11,193 --> 00:00:14,274
+[Phoebe] Oh, mais c'est pas vrai.
+
+6
+00:00:14,575 --> 00:00:18,437
+[Chandler] Mais calme-toi, il y a des trucs pour faire digérer.
+
+7
+00:00:18,457 --> 00:00:21,039
+[Rachel] Ce ne sont pas des maux d'estomac, le travail a déjà commencé.
+
+8
+00:00:21,139 --> 00:00:22,059
+[Rachel] Oh non, c'est pas vrai.
+
+9
+00:00:22,099 --> 00:00:28,243
+[Rachel] Alors si tu penses que si je ne t'ai pas dû revoir, c'est parce que tu représentes encore moins mes yeux que n'importe quel autre, tu te gourres.
+
+10
+00:00:28,263 --> 00:00:30,324
+[Rachel] C'est parce que tu comptes beaucoup plus.
+
+11
+00:00:30,364 --> 00:00:31,065
+[Ross] Rachel.
+
+12
+00:00:31,085 --> 00:00:31,205
+[Rachel] Quoi ?
+
+13
+00:00:36,532 --> 00:00:36,663
+[Ross] Merci.
+
+14
+00:00:54,554 --> 00:00:54,674
+[Ross] Tiens.
+
+15
+00:00:54,694 --> 00:00:57,295
+[Ross] Chut, rendors-toi, ne te lève pas.
+
+16
+00:00:57,755 --> 00:01:01,396
+[Rachel] Je rentre à la maison.
+
+17
+00:01:01,456 --> 00:01:04,657
+[Ross] Oh, ben dis donc, ça a été fantastique.
+
+18
+00:01:05,418 --> 00:01:08,539
+[Ross] Ah oui, je suis d'accord.
+
+19
+00:01:08,559 --> 00:01:10,119
+[Rachel] En fait, t'as appris de nouvelles positions.
+
+20
+00:01:11,780 --> 00:01:16,741
+[Ross] Ouais, enfin, disons qu'il y a un gars à la fac qui m'a filé le sexe pour les débutants pour rigoler.
+
+21
+00:01:16,821 --> 00:01:20,823
+[Ross] Et qui c'est qui rigole maintenant ?
+
+22
+00:01:20,983 --> 00:01:21,983
+[Phoebe] T'as raison.
+
+23
+00:01:25,621 --> 00:01:27,142
+[Phoebe] Sous-titrage ST' 501
+
+24
+00:02:09,485 --> 00:02:10,505
+[Phoebe] Allez, respirez.
+
+25
+00:02:10,525 --> 00:02:11,486
+[Phoebe] Respirez.
+
+26
+00:02:11,526 --> 00:02:12,886
+[Phoebe] Respirez.
+
+27
+00:02:12,926 --> 00:02:16,667
+[Chandler] Voilà, c'est bien.
+
+28
+00:02:16,687 --> 00:02:18,928
+[Chandler] La prochaine fois, je peux dire respirer ?
+
+29
+00:02:18,968 --> 00:02:23,389
+[Monica] Non, la dernière fois, tu l'as dit comme Dracula et ça lui a fait peur.
+
+30
+00:02:23,429 --> 00:02:24,669
+[Phoebe] Bon, je vous apporte quelque chose.
+
+31
+00:02:24,689 --> 00:02:25,669
+[Phoebe] Vous revoulez un petit peu de glace ?
+
+32
+00:02:25,689 --> 00:02:26,670
+[Phoebe] Non, je vous remercie.
+
+33
+00:02:26,690 --> 00:02:27,630
+[Phoebe] Très bien, je reviens tout de suite.
+
+34
+00:02:30,111 --> 00:02:32,151
+[Phoebe] Où est-ce que tu vas ?
+
+35
+00:02:32,171 --> 00:02:33,392
+[Phoebe] Faire un tour aux toilettes.
+
+36
+00:02:33,412 --> 00:02:34,912
+[Chandler] Tu vas pas me laisser seul avec elle ?
+
+37
+00:02:36,527 --> 00:02:37,087
+[Chandler] Pourquoi ?
+
+38
+00:02:37,107 --> 00:02:37,527
+[Chandler] Pourquoi ?
+
+39
+00:02:37,547 --> 00:02:43,128
+[Chandler] Parce que c'est exactement le genre de situation sociale dans laquelle je ne me sens pas à l'aise.
+
+40
+00:02:43,148 --> 00:02:47,129
+[Monica] Mais dans quel genre de situation sociale te sens-tu vraiment à l'aise ?
+
+41
+00:02:47,149 --> 00:02:50,810
+[Chandler] Non, en fait, c'est que finalement, il ne m'est jamais arrivé de rester seul avec elle.
+
+42
+00:02:50,830 --> 00:02:53,230
+[Phoebe] Oh, mais tu vas y arriver.
+
+43
+00:02:53,250 --> 00:02:53,970
+[Phoebe] Non, sûrement pas.
+
+44
+00:02:53,990 --> 00:02:54,890
+[Phoebe] Mais je suis là dans deux minutes.
+
+45
+00:02:54,990 --> 00:03:03,372
+[Phoebe] D'accord.
+
+46
+00:03:03,432 --> 00:03:03,952
+[Chandler] Alors, dites-moi...
+
+47
+00:03:05,580 --> 00:03:09,722
+[Chandler] Vous allez faire quoi pour les vacances ?
+
+48
+00:03:09,742 --> 00:03:17,106
+[Chandler] J'en sais rien encore, peut-être un camp de vacances avec la paroisse.
+
+49
+00:03:17,146 --> 00:03:22,248
+[Chandler] J'espère qu'ils ne savent pas dans quel état vous êtes.
+
+50
+00:03:22,268 --> 00:03:27,711
+[Chandler] Vous vous êtes déjà demandé ce qui était le pire, de mettre un enfant au monde ou de recevoir un coup dans les testicules ?
+
+51
+00:03:30,192 --> 00:03:31,392
+[Chandler] Pardon ?
+
+52
+00:03:31,412 --> 00:03:32,313
+[Chandler] C'est de la curiosité.
+
+53
+00:03:33,503 --> 00:03:35,224
+[Chandler] Oui, personne ne pourra jamais savoir.
+
+54
+00:03:35,244 --> 00:03:39,688
+[Chandler] Bah oui, aucun individu ne vivra jamais les deux.
+
+55
+00:03:39,708 --> 00:03:40,088
+[Chandler] Normalement.
+
+56
+00:03:41,790 --> 00:03:44,592
+[Chandler] Enfin, c'est l'une des grandes questions de la vie qui resteront sans réponse.
+
+57
+00:03:46,954 --> 00:03:54,420
+[Chandler] Enfin, qui sait, il y a peut-être des trucs encore plus insupportables que ces choses-là, non ?
+
+58
+00:03:54,440 --> 00:03:55,061
+[Chandler] Comment ce moment ?
+
+59
+00:04:02,677 --> 00:04:03,857
+[Joey] C'est ouvert.
+
+60
+00:04:03,877 --> 00:04:04,938
+[Rachel] Bonjour.
+
+61
+00:04:04,958 --> 00:04:05,118
+[Rachel] Tiens.
+
+62
+00:04:05,138 --> 00:04:06,359
+[Joey] Qu'est-ce que c'est que ça ?
+
+63
+00:04:06,379 --> 00:04:10,980
+[Joey] C'est mon cadeau pour la crémanière de Monica et Chandler.
+
+64
+00:04:11,000 --> 00:04:13,201
+[Joey] C'est un petit poussin et un caneton.
+
+65
+00:04:13,221 --> 00:04:15,622
+[Joey] Je les ai appelés Poussin Junior et Canard Junior.
+
+66
+00:04:16,703 --> 00:04:18,604
+[Joey] Ah, ça j'y aurais jamais pensé.
+
+67
+00:04:18,684 --> 00:04:19,504
+[Joey] Ouais, génial, hein ?
+
+68
+00:04:19,524 --> 00:04:22,405
+[Joey] Je me suis dit qu'ils s'y plairaient vu qu'ils allaient avoir un beau grand jardin.
+
+69
+00:04:22,445 --> 00:04:26,787
+[Joey] Et puis quand ils seront vieux, ils iront dans cette ferme spéciale où Chandler est allé mettre l'autre caneton.
+
+70
+00:04:28,974 --> 00:04:29,274
+[Phoebe] Oui ?
+
+71
+00:04:30,675 --> 00:04:32,736
+[Joey] Tu sais, c'est dommage qu'on puisse pas leur rendre visite.
+
+72
+00:04:32,756 --> 00:04:33,696
+[Phoebe] Ah, c'est le règlement, tu sais.
+
+73
+00:04:33,716 --> 00:04:38,318
+[Joey] Ah, ouais.
+
+74
+00:04:38,358 --> 00:04:38,859
+[Phoebe] Accroche-toi !
+
+75
+00:04:39,279 --> 00:04:41,100
+[Phoebe] Tu sais que tu es presque tonton.
+
+76
+00:04:41,140 --> 00:04:41,780
+[Joey] Quoi ?
+
+77
+00:04:41,820 --> 00:04:45,262
+[Joey] Erika a eu des contractions la nuit dernière, du coup Monica et Chandler sont à l'hôpital.
+
+78
+00:04:45,342 --> 00:04:45,722
+[Ross] Oh, mince !
+
+79
+00:04:45,822 --> 00:04:48,323
+[Phoebe] Oui, et moi j'ai la vague impression que ça va être une fille.
+
+80
+00:04:48,343 --> 00:04:51,064
+[Ross] T'avais dit exactement la même chose à propos de Ben.
+
+81
+00:04:51,084 --> 00:04:52,085
+[Phoebe] Tu l'as vu jouer au foot ?
+
+82
+00:04:56,157 --> 00:04:57,920
+[Ross] Rachel est là ?
+
+83
+00:04:57,940 --> 00:04:59,182
+[Joey] Je crois qu'elle dort encore.
+
+84
+00:04:59,222 --> 00:05:01,385
+[Joey] Attends, comment ça s'est passé entre vous hier soir ?
+
+85
+00:05:01,405 --> 00:05:03,067
+[Joey] J'ai l'impression qu'elle t'en voulait.
+
+86
+00:05:04,770 --> 00:05:05,951
+[Ross] Oui, mais ça s'est arrangé.
+
+87
+00:05:07,898 --> 00:05:09,239
+[Phoebe] Qu'est-ce que c'est que ce petit sourire ?
+
+88
+00:05:09,259 --> 00:05:10,881
+[Phoebe] Il s'est passé quelque chose entre vous ?
+
+89
+00:05:10,981 --> 00:05:13,303
+[Ross] Je ne suis pas du genre à divulguer des secrets.
+
+90
+00:05:13,323 --> 00:05:15,726
+[Ross] Mais je ne suis pas non plus du genre à coucher et à la fermer.
+
+91
+00:05:15,786 --> 00:05:19,349
+[Ross] On l'a fait toute la nuit.
+
+92
+00:05:19,369 --> 00:05:22,532
+[Ross] Mince, alors Rachel et toi, c'était vraiment merveilleux.
+
+93
+00:05:22,552 --> 00:05:25,255
+[Joey] Mais alors, ça voudrait dire que vous vous remettez ensemble ?
+
+94
+00:05:25,275 --> 00:05:26,997
+[Ross] Ah ben ça, j'en sais rien encore.
+
+95
+00:05:27,017 --> 00:05:28,398
+[Ross] Vous savez, on n'a pas eu le temps de parler.
+
+96
+00:05:28,418 --> 00:05:30,440
+[Phoebe] Mais toi, tu voudrais que ça recommence ?
+
+97
+00:05:30,460 --> 00:05:30,961
+[Ross] J'en sais rien.
+
+98
+00:05:32,542 --> 00:05:33,743
+[Ross] C'était fabuleux.
+
+99
+00:05:33,803 --> 00:05:38,106
+[Ross] Et puis, j'avais l'impression que c'était si parfait quand je la serrais.
+
+100
+00:05:38,126 --> 00:05:42,649
+[Ross] Je peux vous dire que j'avais pas envie de la laisser s'en aller.
+
+101
+00:05:42,689 --> 00:05:43,590
+[Ross] Vous avez raison.
+
+102
+00:05:43,610 --> 00:05:44,711
+[Ross] J'ai envie qu'on soit ensemble.
+
+103
+00:05:44,751 --> 00:05:44,991
+[Ross] Ouais !
+
+104
+00:05:48,017 --> 00:05:51,058
+[Joey] Attends, attends, elle veut toujours aller à Paris?
+
+105
+00:05:51,098 --> 00:05:51,658
+[Ross] J'ai oublié.
+
+106
+00:05:51,759 --> 00:05:53,119
+[Ross] Oh, zut!
+
+107
+00:05:53,139 --> 00:05:53,899
+[Ross] J'espère que non.
+
+108
+00:05:53,919 --> 00:05:55,900
+[Phoebe] Je crois que c'est la meilleure chose qui vous arrive.
+
+109
+00:05:55,920 --> 00:05:58,081
+[Phoebe] C'est vrai, vous deux, vous allez peut-être recommencer.
+
+110
+00:05:58,121 --> 00:06:03,683
+[Phoebe] Monica et Chandler vont avoir leur bébé et Poussin et Canard viennent de faire leur réapparition.
+
+111
+00:06:03,743 --> 00:06:05,424
+[Phoebe] On dirait qu'on est dans une comédie musicale.
+
+112
+00:06:06,384 --> 00:06:13,047
+[Phoebe] Ah, da, da, quand le soleil se lève, il brille de mille fois et qu'avec lui vient...
+
+113
+00:06:13,067 --> 00:06:13,947
+[Phoebe] Salut.
+
+114
+00:06:13,967 --> 00:06:15,008
+[Phoebe] Tant pis, tu connaîtras pas la fin.
+
+115
+00:06:15,128 --> 00:06:15,548
+[Ross] Oh, c'est rien.
+
+116
+00:06:17,658 --> 00:06:17,878
+[Ross] Salut.
+
+117
+00:06:17,958 --> 00:06:19,219
+[Ross] Salut.
+
+118
+00:06:19,259 --> 00:06:20,739
+[Ross] Alors, est-ce que tu as bien dormi ?
+
+119
+00:06:20,779 --> 00:06:21,819
+[Phoebe] Bien.
+
+120
+00:06:21,879 --> 00:06:22,640
+[Ross] Et toi ?
+
+121
+00:06:22,660 --> 00:06:22,940
+[Ross] Génial.
+
+122
+00:06:23,060 --> 00:06:27,721
+[Ross] Tu parles que ça l'était.
+
+123
+00:06:27,741 --> 00:06:29,902
+[Ross] Ça vous ennuie de nous laisser cinq minutes ?
+
+124
+00:06:29,922 --> 00:06:32,283
+[Joey] Non, non, mais tu veux bien surveiller un peu le poussin et le canard ?
+
+125
+00:06:32,303 --> 00:06:33,343
+[Rachel] Le poussin et le canard ?
+
+126
+00:06:33,363 --> 00:06:34,164
+[Rachel] Mais ils n'ont pas claqué ?
+
+127
+00:06:34,184 --> 00:06:36,064
+[Rachel] Craqué, oui.
+
+128
+00:06:36,104 --> 00:06:37,465
+[Phoebe] Oui, ils ont craqué, en effet.
+
+129
+00:06:37,505 --> 00:06:39,566
+[Phoebe] Ils n'ont pas résisté à filer droit à la ferme du bonheur.
+
+130
+00:06:47,723 --> 00:06:51,466
+[Ross] Alors ?
+
+131
+00:06:51,506 --> 00:06:53,748
+[Ross] Bonjour.
+
+132
+00:06:53,768 --> 00:06:55,790
+[Rachel] Bonjour.
+
+133
+00:06:55,810 --> 00:06:56,891
+[Ross] Hier soir, ça a été merveilleux.
+
+134
+00:06:56,911 --> 00:06:59,593
+[Ross] Ah oui, merveilleux.
+
+135
+00:06:59,613 --> 00:07:01,815
+[Rachel] Quand je me suis réveillée, j'avais un grand sourire aux lèvres.
+
+136
+00:07:01,835 --> 00:07:04,017
+[Ross] Moi aussi, c'était comme si...
+
+137
+00:07:04,057 --> 00:07:05,438
+[Ross] Enfin, comme si...
+
+138
+00:07:05,458 --> 00:07:09,502
+[Ross] Comme ces choses dont tu crois qu'elles ne se réaliseront jamais et qui se réalisent.
+
+139
+00:07:09,542 --> 00:07:11,563
+[Ross] Et tu te rends compte que c'est ce que tu avais toujours voulu.
+
+140
+00:07:12,184 --> 00:07:13,585
+[Rachel] Tu as raison.
+
+141
+00:07:13,605 --> 00:07:14,226
+[Rachel] Je crois que c'était...
+
+142
+00:07:17,114 --> 00:07:18,483
+[Rachel] La meilleure façon de se dire au revoir.
+
+143
+00:07:27,383 --> 00:07:29,124
+[Monica] Allez-y encore un petit peu, ça y est.
+
+144
+00:07:29,144 --> 00:07:30,765
+[Phoebe] Bon sang, c'est douloureux.
+
+145
+00:07:30,785 --> 00:07:32,546
+[Chandler] Quoi, ça fait aussi mal que ça ?
+
+146
+00:07:32,566 --> 00:07:36,748
+[Phoebe] C'est là qu'il faudrait vous balancer un coup dans les testicules pour pouvoir comparer.
+
+147
+00:07:36,768 --> 00:07:40,471
+[Phoebe] Le crâne du bébé est en train d'apparaître.
+
+148
+00:07:40,551 --> 00:07:41,391
+[Phoebe] Oui.
+
+149
+00:07:41,411 --> 00:07:42,692
+[Phoebe] Mais c'est vrai.
+
+150
+00:07:42,712 --> 00:07:46,134
+[Phoebe] C'est le crâne le plus magnifique que j'ai jamais vu de ma vie.
+
+151
+00:07:46,154 --> 00:07:48,155
+[Phoebe] Chandler, il faut que tu vois ça.
+
+152
+00:07:48,175 --> 00:07:48,856
+[Chandler] Ça ira, non merci.
+
+153
+00:07:50,225 --> 00:07:52,045
+[Phoebe] Attends, tu n'as pas le droit de manquer ça.
+
+154
+00:07:52,065 --> 00:07:55,646
+[Monica] C'est la venue au monde de ton enfant et surtout, c'est le miracle de la vie.
+
+155
+00:07:55,666 --> 00:07:59,387
+[Chandler] D'accord.
+
+156
+00:07:59,427 --> 00:08:03,048
+[Chandler] Apparemment, c'est le miracle le plus dégoûtant.
+
+157
+00:08:03,088 --> 00:08:08,129
+[Chandler] Continue à pousser.
+
+158
+00:08:08,169 --> 00:08:09,150
+[Phoebe] Voilà.
+
+159
+00:08:10,570 --> 00:08:14,051
+[Phoebe] Ça y est, voilà les épaules.
+
+160
+00:08:14,091 --> 00:08:16,311
+[Phoebe] C'est un petit garçon.
+
+161
+00:08:16,331 --> 00:08:17,332
+[Phoebe] Comment il est ?
+
+162
+00:08:17,392 --> 00:08:18,452
+[Joey] Il est parfaitement bien.
+
+163
+00:08:19,362 --> 00:08:21,985
+[Chandler] Vous y êtes arrivés.
+
+164
+00:08:22,005 --> 00:08:23,186
+[Chandler] C'est un bébé.
+
+165
+00:08:23,286 --> 00:08:25,868
+[Chandler] Un magnifique petit bébé.
+
+166
+00:08:25,888 --> 00:08:31,013
+[Chandler] Avec plein d'autres trucs que je vais faire sans ne pas voir.
+
+167
+00:08:31,033 --> 00:08:33,996
+[Rachel] Vous voulez couper le cordon ombilical ?
+
+168
+00:08:34,056 --> 00:08:34,156
+[Rachel] Oui.
+
+169
+00:08:34,176 --> 00:08:38,220
+[Rachel] Tiens.
+
+170
+00:08:38,260 --> 00:08:41,603
+[Joey] Mais c'est spongieux.
+
+171
+00:08:42,144 --> 00:08:42,945
+[Phoebe] Oh...
+
+172
+00:08:44,267 --> 00:08:47,129
+[Phoebe] Ça va, mon amour.
+
+173
+00:08:47,169 --> 00:08:53,934
+[Monica] Toi, tu peux te dire que je vais t'aimer si fort que toutes les autres femmes te paraîtront toutes fans à côté de moi.
+
+174
+00:08:54,034 --> 00:08:55,795
+[Phoebe] On a vraiment beaucoup de chance.
+
+175
+00:08:55,815 --> 00:08:58,577
+[Chandler] Je sais, oui.
+
+176
+00:08:58,617 --> 00:09:01,979
+[Chandler] Chérie, il a tes yeux.
+
+177
+00:09:01,999 --> 00:09:05,722
+[Chandler] Non, je sais bien que c'est pas possible, mais il les a.
+
+178
+00:09:05,742 --> 00:09:07,083
+[Phoebe] Nous allons aller lui faire sa toilette.
+
+179
+00:09:07,283 --> 00:09:07,363
+[Chandler] Oui.
+
+180
+00:09:10,240 --> 00:09:13,562
+[Phoebe] C'est incroyable ce qu'il est mignon.
+
+181
+00:09:13,602 --> 00:09:15,444
+[Phoebe] Je vous remercie mille fois.
+
+182
+00:09:15,464 --> 00:09:16,925
+[Phoebe] Si vous êtes heureux, moi je le suis aussi.
+
+183
+00:09:17,805 --> 00:09:19,587
+[Chandler] Et comment vous vous sentez ?
+
+184
+00:09:19,647 --> 00:09:21,068
+[Rachel] Un peu fatiguée.
+
+185
+00:09:21,108 --> 00:09:23,129
+[Joey] Vous n'allez pas pouvoir vous reposer longtemps.
+
+186
+00:09:23,149 --> 00:09:31,235
+[Phoebe] Le deuxième arrive dans une minute.
+
+187
+00:09:31,255 --> 00:09:32,876
+[Phoebe] Veuillez m'excuser, qu'est-ce qui doit arriver ?
+
+188
+00:09:32,896 --> 00:09:36,118
+[Joey] Dans quoi, docteur ?
+
+189
+00:09:36,158 --> 00:09:37,840
+[Joey] Le deuxième bébé, mais ça devrait être rapide.
+
+190
+00:09:37,880 --> 00:09:38,180
+[Joey] Ah oui.
+
+191
+00:09:38,728 --> 00:09:42,510
+[Phoebe] Oui, mais nous, nous n'en avions commandé qu'un.
+
+192
+00:09:42,550 --> 00:09:44,972
+[Joey] Vous saviez bien que c'était des jumeaux, n'est-ce pas ?
+
+193
+00:09:45,032 --> 00:09:45,912
+[Chandler] Oui.
+
+194
+00:09:45,932 --> 00:09:54,978
+[Chandler] Pourquoi ça se voit pas qu'on a l'air de deux personnes au courant ?
+
+195
+00:09:54,998 --> 00:09:57,399
+[Chandler] J'en reviens pas que vous n'ayez pas su que c'était des jumeaux.
+
+196
+00:09:57,419 --> 00:09:58,860
+[Chandler] Jusque-là, c'était jamais arrivé.
+
+197
+00:09:58,880 --> 00:10:01,822
+[Chandler] Vous savez que ça nous fait une belle jambe que vous nous disiez ça maintenant ?
+
+198
+00:10:02,705 --> 00:10:04,586
+[Phoebe] Mais vous, vous saviez que c'était des jumeaux ?
+
+199
+00:10:04,626 --> 00:10:07,408
+[Joey] Oui, c'est noté sur les papiers que nous avons reçus de la clinique de l'Ohio.
+
+200
+00:10:07,448 --> 00:10:08,869
+[Phoebe] Et quelqu'un vous l'a dit, à vous ?
+
+201
+00:10:08,889 --> 00:10:10,590
+[Phoebe] Non, j'ai pas le souvenir.
+
+202
+00:10:10,630 --> 00:10:13,652
+[Phoebe] Cela dit, ils ont dû faire allusion au fait qu'il y avait deux battements de cœur.
+
+203
+00:10:13,672 --> 00:10:15,973
+[Phoebe] Moi, j'ai cru que c'était le mien et celui du bébé.
+
+204
+00:10:15,993 --> 00:10:22,577
+[Phoebe] Souvent, ils répétaient que les battements étaient très forts et je me disais, vaut mieux parce que j'attends un bébé.
+
+205
+00:10:22,597 --> 00:10:24,038
+[Phoebe] C'est vraiment incroyable.
+
+206
+00:10:24,058 --> 00:10:25,759
+[Phoebe] Mais c'est vrai qu'il y a des jumeaux dans ma famille ?
+
+207
+00:10:25,819 --> 00:10:28,741
+[Phoebe] Intéressant.
+
+208
+00:10:28,761 --> 00:10:29,842
+[Chandler] Je peux te voir un petit instant ?
+
+209
+00:10:33,248 --> 00:10:34,308
+[Phoebe] Bon, qu'est-ce qu'on fait ?
+
+210
+00:10:34,328 --> 00:10:35,509
+[Phoebe] Comment ça, qu'est-ce qu'on fait ?
+
+211
+00:10:35,529 --> 00:10:37,569
+[Phoebe] Des chumeaux.
+
+212
+00:10:37,589 --> 00:10:38,189
+[Phoebe] Des chumeaux.
+
+213
+00:10:38,229 --> 00:10:41,890
+[Chandler] Non mais attends, on dirait que ça te fait paniquer.
+
+214
+00:10:41,930 --> 00:10:44,911
+[Chandler] Et j'aimerais que tu paniques aussi.
+
+215
+00:10:44,951 --> 00:10:49,192
+[Chandler] Bon, qu'est-ce que tu dirais qu'on en garda et qu'on dise qu'on prend une option sur le second ?
+
+216
+00:10:49,212 --> 00:10:51,233
+[Chandler] Non mais tu ne songes tout de même pas à les séparer.
+
+217
+00:10:51,273 --> 00:10:52,033
+[Chandler] Et pourquoi pas ?
+
+218
+00:10:52,073 --> 00:10:59,535
+[Chandler] On pourrait donner à chacun d'eux la moitié d'une médaille, ce qui fait que dans quelques années, ils pourraient se retrouver.
+
+219
+00:10:59,595 --> 00:11:00,555
+[Chandler] Et être enfin réunis.
+
+220
+00:11:01,923 --> 00:11:04,284
+[Chandler] Je pense que ce sera un grand jour pour tout le monde.
+
+221
+00:11:04,344 --> 00:11:07,525
+[Monica] Bon, d'accord, mais imagine que celui qui adopte l'autre enfant soit quelqu'un de monstrueux.
+
+222
+00:11:07,565 --> 00:11:08,826
+[Chandler] Oui, mais c'est pas certain.
+
+223
+00:11:08,886 --> 00:11:10,426
+[Chandler] Imagine qu'il soit adopté par un roi.
+
+224
+00:11:10,446 --> 00:11:13,067
+[Charlie] Mais justement, j'ai entendu dire qu'un roi cherchait à adopter.
+
+225
+00:11:14,548 --> 00:11:17,209
+[Chandler] Monica, je ne crois pas qu'on soit prêt à avoir deux bébés.
+
+226
+00:11:17,229 --> 00:11:19,130
+[Phoebe] Ça n'a aucune importance.
+
+227
+00:11:19,150 --> 00:11:22,931
+[Charlie] Ça fait tellement longtemps qu'on attend cet instant que je me fiche qu'il y ait deux bébés.
+
+228
+00:11:22,951 --> 00:11:24,452
+[Phoebe] Je me fiche qu'il y en ait trois.
+
+229
+00:11:24,492 --> 00:11:28,153
+[Charlie] Tiens, je vais même te dire, je me fiche que tous les comédiens de 8, ça suffit, sortent de ce ventre.
+
+230
+00:11:29,940 --> 00:11:32,181
+[Phoebe] Nous allons les ramener à la maison parce que ce sont nos enfants.
+
+231
+00:11:32,221 --> 00:11:33,862
+[Chandler] Oui, d'accord.
+
+232
+00:11:33,882 --> 00:11:37,403
+[Chandler] Chut.
+
+233
+00:11:37,463 --> 00:11:37,903
+[Joey] On les garde.
+
+234
+00:11:37,963 --> 00:11:38,644
+[Phoebe] Oui, on les garde.
+
+235
+00:11:38,704 --> 00:11:40,744
+[Joey] On les garde.
+
+236
+00:11:40,804 --> 00:11:43,526
+[Joey] Oui, eh bien, nous, je crois qu'on est prêts par ici.
+
+237
+00:11:43,566 --> 00:11:47,527
+[Joey] Allez-y, Erika, commencez à pousser maintenant.
+
+238
+00:11:47,547 --> 00:11:48,407
+[Joey] Ça y est, elle arrive.
+
+239
+00:11:48,468 --> 00:11:50,288
+[Chandler] Elle ?
+
+240
+00:11:50,308 --> 00:11:51,629
+[Chandler] C'est une...
+
+241
+00:11:51,709 --> 00:11:54,450
+[Chandler] Oui.
+
+242
+00:11:54,470 --> 00:11:58,091
+[Chandler] Ça veut dire qu'on va en avoir un de chaque.
+
+243
+00:11:58,111 --> 00:11:59,372
+[Ross] Cela dit, maintenant, ça suffit, hein ?
+
+244
+00:12:03,297 --> 00:12:07,198
+[Ross] Et là, elle a dit que c'était la meilleure façon de se dire au revoir.
+
+245
+00:12:07,278 --> 00:12:09,399
+[Joey] Oh, mince, alors.
+
+246
+00:12:09,459 --> 00:12:10,660
+[Joey] Et toi, qu'est-ce que t'as dit ?
+
+247
+00:12:10,720 --> 00:12:11,080
+[Ross] Eh, rien.
+
+248
+00:12:11,100 --> 00:12:12,741
+[Ross] Qu'est-ce que tu voulais que je réponde à ça ?
+
+249
+00:12:12,801 --> 00:12:15,442
+[Phoebe] Enfin, il faut que tu lui dises ce que tu ressens pour elle.
+
+250
+00:12:15,462 --> 00:12:16,282
+[Joey] Sûrement pas.
+
+251
+00:12:16,322 --> 00:12:18,243
+[Joey] Tu ne peux pas abandonner comme ça.
+
+252
+00:12:18,263 --> 00:12:21,444
+[Joey] Ce n'est pas ce qu'aurait fait un dinosaure.
+
+253
+00:12:21,464 --> 00:12:22,584
+[Joey] De quoi ?
+
+254
+00:12:22,604 --> 00:12:25,925
+[Joey] J'essaie seulement de parler ton langage.
+
+255
+00:12:25,985 --> 00:12:29,087
+[Phoebe] Ross, Rachel ne sait pas que tu voudrais que ça recommence entre vous.
+
+256
+00:12:29,107 --> 00:12:32,048
+[Phoebe] Si jamais elle le savait, elle penserait autrement et peut-être qu'elle déciderait de rester.
+
+257
+00:12:32,168 --> 00:12:32,348
+[Ross] Oui.
+
+258
+00:12:33,517 --> 00:12:34,637
+[Ross] Non, tu y crois réellement ?
+
+259
+00:12:34,657 --> 00:12:35,918
+[Phoebe] Est-ce que je te le dis ?
+
+260
+00:12:35,958 --> 00:12:37,178
+[Phoebe] Ah oui, tiens, attends.
+
+261
+00:12:37,198 --> 00:12:41,279
+[Phoebe] C'est le moment de la comédie musicale où on trouve une chanson vraiment convaincante.
+
+262
+00:12:41,299 --> 00:12:45,120
+[Phoebe] Faut pas t'accepter son refus.
+
+263
+00:12:45,160 --> 00:12:47,020
+[Phoebe] Si elle s'en va, tout est perdu.
+
+264
+00:12:47,801 --> 00:12:48,581
+[Phoebe] Salut.
+
+265
+00:12:48,641 --> 00:12:51,702
+[Phoebe] On me laisse jamais finir une chanson ici.
+
+266
+00:12:51,982 --> 00:12:52,582
+[Rachel] Salut.
+
+267
+00:12:52,602 --> 00:12:54,582
+[Rachel] Voilà, je viens de déposer Emma chez ma mère.
+
+268
+00:12:54,602 --> 00:12:55,123
+[Joey] Très bien.
+
+269
+00:12:55,163 --> 00:12:56,463
+[Joey] Elle ne part pas avec toi ce soir ?
+
+270
+00:12:56,855 --> 00:12:59,437
+[Rachel] Non, on a décidé que je partais la première et que je m'installais.
+
+271
+00:12:59,477 --> 00:13:01,379
+[Rachel] Et maman amènera Emma à Paris dimanche.
+
+272
+00:13:01,399 --> 00:13:04,261
+[Phoebe] Ben dis donc, 8 heures de vol avec une petite dindin, bon courage maman.
+
+273
+00:13:04,281 --> 00:13:05,102
+[Rachel] Tu rigoles ?
+
+274
+00:13:05,182 --> 00:13:10,847
+[Rachel] 8 heures avec ma mère qui va parler diététique, bon courage Emma.
+
+275
+00:13:10,867 --> 00:13:13,830
+[Ross] Très bien, je crois que vous avez raison, j'aurais dû lui dire ce que j'éprouve pour elle.
+
+276
+00:13:13,950 --> 00:13:16,132
+[Ross] Ross, attends, attends, attends.
+
+277
+00:13:16,152 --> 00:13:17,493
+[Ross] Quoi, qu'est-ce qu'il y a ?
+
+278
+00:13:17,533 --> 00:13:18,574
+[Joey] Rapporte-moi un muffin.
+
+279
+00:13:18,714 --> 00:13:22,878
+[Rachel] Pas un muffin.
+
+280
+00:13:22,978 --> 00:13:23,278
+[Joey] Rachel ?
+
+281
+00:13:23,338 --> 00:13:23,518
+[Joey] Oui ?
+
+282
+00:13:25,749 --> 00:13:36,918
+[Joey] J'ai appris que tu partais ce soir, mais j'aurais voulu pouvoir te dire que je t'aime.
+
+283
+00:13:36,958 --> 00:13:42,943
+[Joey] Bon, alors, je sais pas si ça peut faire changer les projets que tu as, mais...
+
+284
+00:13:42,963 --> 00:13:44,244
+[Joey] J'ai pensé que tu devais le savoir.
+
+285
+00:13:44,264 --> 00:13:50,069
+[Rachel] Gunther !
+
+286
+00:13:50,109 --> 00:13:52,070
+[Rachel] Je t'aime beaucoup, moi aussi.
+
+287
+00:13:52,090 --> 00:13:53,752
+[Rachel] Pas du même amour que toi, j'imagine ?
+
+288
+00:13:54,888 --> 00:13:56,609
+[Rachel] Mais je t'aime.
+
+289
+00:13:56,649 --> 00:14:13,762
+[Rachel] Et quand je serai dans un bistrot à Paris à boire un café et que je verrai un homme avec des cheveux plus clairs que le soleil, je penserai à toi.
+
+290
+00:14:13,802 --> 00:14:14,243
+[Rachel] Bon, allez, salut.
+
+291
+00:14:14,263 --> 00:14:18,806
+[Rachel] Au revoir.
+
+292
+00:14:18,886 --> 00:14:22,089
+[Phoebe] Oh, c'est pas vrai !
+
+293
+00:14:22,109 --> 00:14:23,530
+[Phoebe] Ça, c'est incroyable !
+
+294
+00:14:24,368 --> 00:14:25,688
+[Joey] Tu sais ce qui pourrait arranger les choses ?
+
+295
+00:14:25,708 --> 00:14:37,952
+[Phoebe] J'ai pas envie de t'apporter un muffin !
+
+296
+00:14:37,972 --> 00:14:41,113
+[Monica] Tu crois qu'ils sont déjà capables de se reconnaître ?
+
+297
+00:14:41,133 --> 00:14:42,213
+[Chandler] C'est possible.
+
+298
+00:14:42,233 --> 00:14:48,935
+[Chandler] Je dirais que c'est comme deux personnes ayant vécu dans des appartements mitoyens pendant des années et qui, un beau jour, se découvrent après avoir été expulsées d'un vagin.
+
+299
+00:14:50,677 --> 00:14:53,597
+[Phoebe] Nous allons amener Erika en salle de repos maintenant.
+
+300
+00:14:53,637 --> 00:14:56,898
+[Phoebe] Avant, je voudrais lui dire quelque chose.
+
+301
+00:14:56,938 --> 00:15:02,419
+[Phoebe] Voilà, nous avons décidé d'appeler la petite fille Erika.
+
+302
+00:15:02,439 --> 00:15:06,460
+[Phoebe] C'est incroyable, c'est le même prénom que les miens !
+
+303
+00:15:06,540 --> 00:15:10,780
+[Rachel] Ah ben ça alors, quelle coïncidence.
+
+304
+00:15:10,800 --> 00:15:14,161
+[Rachel] Moi maintenant, je vais aller me reposer.
+
+305
+00:15:14,181 --> 00:15:16,961
+[Rachel] Je suis vraiment contente de vous avoir choisi.
+
+306
+00:15:16,981 --> 00:15:19,662
+[Rachel] Vous allez faire des parents fantastiques.
+
+307
+00:15:19,702 --> 00:15:20,262
+[Phoebe] Même Chandler !
+
+308
+00:15:24,197 --> 00:15:24,957
+[Phoebe] Au revoir.
+
+309
+00:15:25,017 --> 00:15:25,738
+[Chandler] Au revoir.
+
+310
+00:15:25,798 --> 00:15:26,618
+[Monica] On vous téléphonera.
+
+311
+00:15:26,638 --> 00:15:27,278
+[Phoebe] C'est gentil.
+
+312
+00:15:27,338 --> 00:15:28,899
+[Chandler] Et amusez-vous bien en camp de vacances.
+
+313
+00:15:34,921 --> 00:15:37,342
+[Phoebe] Oh, qu'est-ce qu'ils sont mignons.
+
+314
+00:15:37,362 --> 00:15:40,003
+[Phoebe] Tu as raison.
+
+315
+00:15:40,023 --> 00:15:41,904
+[Chandler] Tu veux pas qu'on échange ?
+
+316
+00:15:41,944 --> 00:15:42,644
+[Phoebe] Si tu veux.
+
+317
+00:15:42,744 --> 00:15:44,925
+[Chandler] Allons-y.
+
+318
+00:15:44,965 --> 00:15:47,166
+[Chandler] Attends une seconde.
+
+319
+00:15:47,286 --> 00:15:47,826
+[Chandler] Euh... Non.
+
+320
+00:15:47,886 --> 00:15:48,486
+[Chandler] Il va falloir...
+
+321
+00:15:48,586 --> 00:15:49,607
+[Chandler] Non, en fait...
+
+322
+00:15:49,667 --> 00:15:51,988
+[Chandler] Ah...
+
+323
+00:15:54,685 --> 00:15:56,666
+[Chandler] Et on fera ça plus tard.
+
+324
+00:15:56,686 --> 00:16:02,008
+[Chandler] C'est préférable.
+
+325
+00:16:02,028 --> 00:16:03,189
+[Rachel] Joey, qu'est-ce que tu fais ?
+
+326
+00:16:03,249 --> 00:16:06,530
+[Joey] Oh, c'est un petit panneau de bienvenue pour le bébé.
+
+327
+00:16:06,590 --> 00:16:07,571
+[Phoebe] Oh, c'est gentil.
+
+328
+00:16:07,691 --> 00:16:09,872
+[Phoebe] Oh, et ça, c'est le bébé.
+
+329
+00:16:09,912 --> 00:16:13,734
+[Joey] Non, je me suis assis dans la peinture.
+
+330
+00:16:13,794 --> 00:16:15,995
+[Phoebe] Alors, tu as pu parler à Rachel ?
+
+331
+00:16:16,638 --> 00:16:19,200
+[Ross] Non, et je ne vais pas le faire.
+
+332
+00:16:19,220 --> 00:16:19,921
+[Ross] Quoi ?
+
+333
+00:16:19,941 --> 00:16:20,601
+[Ross] Pourquoi ?
+
+334
+00:16:20,621 --> 00:16:22,402
+[Ross] Parce qu'elle risque de me flinguer en plein vol.
+
+335
+00:16:22,422 --> 00:16:24,364
+[Ross] Vous avez vu ce qui s'est passé avec Gunther ?
+
+336
+00:16:24,384 --> 00:16:25,385
+[Ross] C'est tout sauf drôle.
+
+337
+00:16:25,405 --> 00:16:28,047
+[Phoebe] Comment est-ce que tu peux te comparer à Gunther ?
+
+338
+00:16:28,087 --> 00:16:30,909
+[Phoebe] Il faut bien reconnaître qu'il est nettement plus sexy que toi, c'est évident.
+
+339
+00:16:30,929 --> 00:16:36,433
+[Phoebe] Mais toi, tu as eu des relations amoureuses avec elle et vous avez couché ensemble hier soir.
+
+340
+00:16:36,473 --> 00:16:38,575
+[Ross] Et pourtant, elle continue à vouloir s'en aller.
+
+341
+00:16:38,635 --> 00:16:41,057
+[Ross] Il est clair que c'est exactement ce qu'elle veut faire.
+
+342
+00:16:41,137 --> 00:16:42,358
+[Ross] Ouais, je vois ce que tu veux dire.
+
+343
+00:16:42,418 --> 00:16:43,239
+[Joey] Il m'est souvent arrivé...
+
+344
+00:16:43,259 --> 00:16:44,179
+[Phoebe] Lève-toi, Joey.
+
+345
+00:16:44,239 --> 00:16:45,060
+[Phoebe] Oh, merde !
+
+346
+00:16:46,762 --> 00:16:49,703
+[Ross] Écoute, si je dois tout lui dire, je ne suis pas obligé de le faire tout de suite.
+
+347
+00:16:49,743 --> 00:16:50,444
+[Ross] Je vais la revoir.
+
+348
+00:16:50,484 --> 00:16:52,044
+[Ross] On a encore un peu de temps devant nous.
+
+349
+00:16:52,064 --> 00:16:53,125
+[Phoebe] Qu'est-ce que tu racontes ?
+
+350
+00:16:53,165 --> 00:16:54,865
+[Phoebe] Elle va partir pour Paris.
+
+351
+00:16:54,905 --> 00:16:56,666
+[Phoebe] Elle va forcément rencontrer un autre mec.
+
+352
+00:16:56,686 --> 00:16:59,207
+[Phoebe] Tu sais combien il y a de mecs canons à Paris ?
+
+353
+00:16:59,227 --> 00:17:04,669
+[Phoebe] C'est une ville où règnent les Gunther.
+
+354
+00:17:04,689 --> 00:17:05,310
+[Phoebe] Salut !
+
+355
+00:17:05,330 --> 00:17:06,150
+[Phoebe] Salut !
+
+356
+00:17:06,170 --> 00:17:07,991
+[Joey] Je peux savoir ce que c'est que ça ?
+
+357
+00:17:08,011 --> 00:17:08,911
+[Joey] Je viens de faire un petit truc.
+
+358
+00:17:08,931 --> 00:17:11,272
+[Joey] Si j'avais eu plus de temps, j'aurais fait beaucoup mieux, mais...
+
+359
+00:17:14,070 --> 00:17:16,112
+[Ross] Oh ben ça alors, t'as fait ça tout seul ?
+
+360
+00:17:16,132 --> 00:17:18,014
+[Phoebe] Je trouve ça magnifique chérie.
+
+361
+00:17:18,034 --> 00:17:22,438
+[Joey] Mike, tu sais que les bébés ne savent pas lire.
+
+362
+00:17:22,458 --> 00:17:25,160
+[Rachel] Salut, le taxi que j'ai commandé vient d'arriver.
+
+363
+00:17:25,180 --> 00:17:26,962
+[Rachel] Je n'en reviens pas qu'il soit pas encore là.
+
+364
+00:17:27,002 --> 00:17:29,884
+[Rachel] Et moi qui dois prendre ce stupide avion, je ne vais pas voir le bébé.
+
+365
+00:17:29,904 --> 00:17:33,628
+[Joey] Mais Monica vient de nous appeler du taxi, il devrait être là d'une minute à l'autre.
+
+366
+00:17:33,708 --> 00:17:35,690
+[Joey] Il paraît qu'ils ont une énorme surprise.
+
+367
+00:17:35,730 --> 00:17:40,394
+[Phoebe] Oui, d'ailleurs elle était joyeuse quand elle te l'a dit, parce que le fils d'Ethel, ma copine, est venu au monde avec une sorte de toute petite barbe.
+
+368
+00:17:42,682 --> 00:17:49,128
+[Phoebe] Salut !
+
+369
+00:17:49,208 --> 00:17:50,349
+[Chandler] Oh, mon Dieu !
+
+370
+00:17:50,409 --> 00:17:52,651
+[Chandler] Oh, le trésor !
+
+371
+00:17:52,671 --> 00:17:54,133
+[Chandler] Salut !
+
+372
+00:17:54,173 --> 00:17:58,677
+[Joey] Salut !
+
+373
+00:17:58,717 --> 00:18:03,601
+[Joey] Alors, c'est quoi cette énorme surprise ?
+
+374
+00:18:03,701 --> 00:18:04,222
+[Rachel] Oh !
+
+375
+00:18:05,872 --> 00:18:06,813
+[Rachel] Il y en a deux.
+
+376
+00:18:06,853 --> 00:18:07,874
+[Rachel] Attendez, vous voulez bien nous expliquer ?
+
+377
+00:18:07,894 --> 00:18:09,315
+[Ross] Attendez, attendez, question un peu idiote.
+
+378
+00:18:09,335 --> 00:18:12,037
+[Ross] À l'hôpital, ils savent que vous en avez piqué deux ?
+
+379
+00:18:12,077 --> 00:18:13,558
+[Joey] Mais c'est ça alors ?
+
+380
+00:18:13,618 --> 00:18:15,320
+[Joey] Oh, ils sont trop mignons.
+
+381
+00:18:15,340 --> 00:18:17,581
+[Joey] Mais on peut peut-être savoir quel genre c'est ?
+
+382
+00:18:17,641 --> 00:18:18,102
+[Joey] Oui, oui, oui.
+
+383
+00:18:18,222 --> 00:18:19,623
+[Phoebe] Là, c'est un petit garçon.
+
+384
+00:18:19,703 --> 00:18:21,144
+[Joey] Et là, c'est une petite fille.
+
+385
+00:18:21,184 --> 00:18:22,185
+[Chandler] Elle s'appelle Erika.
+
+386
+00:18:22,505 --> 00:18:25,588
+[Joey] Hé, la mère s'appelait pas comme ça aussi.
+
+387
+00:18:26,408 --> 00:18:27,429
+[Chandler] Ah, si, si.
+
+388
+00:18:27,589 --> 00:18:30,011
+[Chandler] Et c'est dommage que vous n'ayez pas eu le temps d'apprendre à vous connaître.
+
+389
+00:18:30,051 --> 00:18:30,812
+[Chandler] Ah bah oui, tiens.
+
+390
+00:18:32,145 --> 00:18:34,506
+[Phoebe] Et lui, on l'a appelé Jack, comme papa.
+
+391
+00:18:34,566 --> 00:18:36,986
+[Ross] Oh, alors là, il va être très content, crois-moi.
+
+392
+00:18:37,006 --> 00:18:38,787
+[Phoebe] Jack Bing, j'aime bien.
+
+393
+00:18:38,827 --> 00:18:41,088
+[Phoebe] Oui, ça sonne comme un nom de journaliste des années 40.
+
+394
+00:18:41,108 --> 00:18:42,628
+[Phoebe] Vous savez, Jack Bing, Gazette du Matin.
+
+395
+00:18:42,728 --> 00:18:49,510
+[Phoebe] Je vais m'occuper de cette affaire et vous allez tout savoir.
+
+396
+00:18:49,590 --> 00:18:52,591
+[Rachel] Oh, qu'est-ce qu'ils sont mignons.
+
+397
+00:18:52,611 --> 00:18:54,311
+[Rachel] Oh, ils sont magnifiques.
+
+398
+00:18:54,331 --> 00:18:55,772
+[Rachel] J'en veux un.
+
+399
+00:18:55,812 --> 00:18:56,792
+[Rachel] Ah, ouais?
+
+400
+00:18:56,812 --> 00:18:57,872
+[Rachel] Ben, dis-moi lequel.
+
+401
+00:18:57,892 --> 00:19:00,253
+[Phoebe] J'essaierai de le mettre sous mon manteau.
+
+402
+00:19:01,743 --> 00:19:03,104
+[Joey] Je suis sérieux.
+
+403
+00:19:03,124 --> 00:19:04,445
+[Joey] Tu n'en voudrais pas un comme ça ?
+
+404
+00:19:04,465 --> 00:19:06,326
+[Phoebe] Pas un, je veux tout un paquet.
+
+405
+00:19:06,366 --> 00:19:07,447
+[Phoebe] C'est vrai ?
+
+406
+00:19:07,507 --> 00:19:07,747
+[Phoebe] Oui.
+
+407
+00:19:07,787 --> 00:19:12,089
+[Phoebe] On leur apprendrait à chanter et on pourrait faire une sorte de famille von Trapp.
+
+408
+00:19:12,149 --> 00:19:13,470
+[Rachel] Enfin, sans les nazis.
+
+409
+00:19:13,490 --> 00:19:14,671
+[Phoebe] Cela dit, ça risque d'être sans intérêt.
+
+410
+00:19:16,072 --> 00:19:17,193
+[Rachel] Enfin, on fera avec.
+
+411
+00:19:17,213 --> 00:19:20,074
+[Rachel] Désolée de vous dire ça, mais si je ne pars pas maintenant, je vais rater mon avion.
+
+412
+00:19:20,495 --> 00:19:22,396
+[Monica] Je suis contente que tu aies pu voir les bébés.
+
+413
+00:19:22,416 --> 00:19:24,157
+[Rachel] Oui, moi aussi.
+
+414
+00:19:24,177 --> 00:19:28,760
+[Rachel] La seule chose qui m'ennuie, c'est de ne pas rester avec vous pour voir comment vous gérez la situation.
+
+415
+00:19:31,038 --> 00:19:31,398
+[Rachel] Bon, allez.
+
+416
+00:19:31,418 --> 00:19:35,061
+[Rachel] Non, je veux pas vous dire au revoir encore une fois.
+
+417
+00:19:35,081 --> 00:19:36,362
+[Rachel] Je vous aime tous.
+
+418
+00:19:36,403 --> 00:19:37,283
+[Rachel] Vraiment fort.
+
+419
+00:19:37,343 --> 00:19:38,624
+[Ross] Oui, on t'aime.
+
+420
+00:19:38,664 --> 00:19:39,885
+[Rachel] Allez, tu nous appelles quand tu arrives.
+
+421
+00:19:39,905 --> 00:19:40,186
+[Rachel] Promis.
+
+422
+00:19:42,247 --> 00:19:46,511
+[Rachel] Ross, viens par là.
+
+423
+00:19:46,531 --> 00:19:49,834
+[Rachel] Je voudrais que tu saches que...
+
+424
+00:19:49,854 --> 00:19:53,397
+[Rachel] la nuit dernière...
+
+425
+00:19:53,417 --> 00:19:56,279
+[Rachel] je l'oublierai jamais.
+
+426
+00:19:56,299 --> 00:19:57,080
+[Ross] Moi non plus, tu sais.
+
+427
+00:20:03,289 --> 00:20:03,869
+[Ross] Oh, mince.
+
+428
+00:20:03,929 --> 00:20:08,632
+[Rachel] Bon, allez, maintenant, il faut que je me sauve.
+
+429
+00:20:08,692 --> 00:20:10,053
+[Rachel] Allez.
+
+430
+00:20:10,173 --> 00:20:13,074
+[Rachel] Au revoir.
+
+431
+00:20:13,154 --> 00:20:18,237
+[Rachel] Oh, ils vont me détester là-bas, je le sens.
+
+432
+00:20:18,257 --> 00:20:22,379
+[Joey] Tu l'as laissé partir sans rien faire.
+
+433
+00:20:23,320 --> 00:20:23,400
+[Joey] Oui.
+
+434
+00:20:23,420 --> 00:20:24,821
+[Joey] C'est peut-être ce que t'avais de mieux à faire ?
+
+435
+00:20:25,817 --> 00:20:26,017
+[Joey] Oui.
+
+436
+00:20:26,037 --> 00:20:27,917
+[Joey] Mais oui.
+
+437
+00:20:27,937 --> 00:20:30,378
+[Joey] Tu sais, je crois qu'il faut que tu...
+
+438
+00:20:30,398 --> 00:20:33,159
+[Joey] que tu te rappelles la nuit dernière, ce que vous avez fait.
+
+439
+00:20:33,179 --> 00:20:36,499
+[Joey] Je dirais que c'était peut-être...
+
+440
+00:20:36,519 --> 00:20:40,000
+[Joey] Ben oui, dis-toi que c'était peut-être la meilleure façon de vous dire au revoir.
+
+441
+00:20:40,040 --> 00:20:42,281
+[Phoebe] Oui, mais maintenant, elle saura pas ce qu'il éprouve pour elle.
+
+442
+00:20:42,301 --> 00:20:43,501
+[Joey] Ben, c'est pas grave.
+
+443
+00:20:43,581 --> 00:20:45,101
+[Joey] Il faut dire que c'est peut-être...
+
+444
+00:20:45,121 --> 00:20:46,381
+[Joey] Ouais, c'est peut-être mieux comme ça.
+
+445
+00:20:47,022 --> 00:20:48,282
+[Joey] Je veux dire, cette fois...
+
+446
+00:20:49,257 --> 00:20:49,858
+[Joey] Oui, t'as raison.
+
+447
+00:20:49,878 --> 00:20:50,278
+[Joey] Sauf que moi...
+
+448
+00:21:21,031 --> 00:21:23,332
+[Ross] Je n'ai pas du tout envie de l'oublier.
+
+449
+00:21:23,352 --> 00:21:24,212
+[Ross] Comment ça ?
+
+450
+00:21:24,252 --> 00:21:26,473
+[Ross] Eh ben oui, oui, j'ai envie d'être avec elle.
+
+451
+00:21:26,533 --> 00:21:26,933
+[Ross] Ah oui ?
+
+452
+00:21:26,993 --> 00:21:28,494
+[Ross] Oui, je vais même lui courir après.
+
+453
+00:21:28,534 --> 00:21:31,815
+[Phoebe] Ouais, Ross !
+
+454
+00:21:31,855 --> 00:21:32,815
+[Phoebe] Non, attends, attends !
+
+455
+00:21:32,835 --> 00:21:34,176
+[Phoebe] Prends ton manteau, prends ton manteau !
+
+456
+00:21:34,428 --> 00:21:35,508
+[Joey] Mon manteau.
+
+457
+00:21:35,528 --> 00:21:36,529
+[Joey] C'est vraiment génial.
+
+458
+00:21:36,549 --> 00:21:39,870
+[Chandler] Alors moi, j'ai aucune idée de ce qui se passe ici, mais je trouve ça très excitant.
+
+459
+00:21:39,890 --> 00:21:42,050
+[Joey] Mais Ross, Ross, t'as pensé à ce qu'elle pourrait te dire ?
+
+460
+00:21:42,070 --> 00:21:43,831
+[Ross] J'en sais rien du tout, mais je...
+
+461
+00:21:43,851 --> 00:21:48,792
+[Ross] Enfin, même si elle veut me flinguer, en tout cas, je ne passerai pas le restant de mes jours à me demander ce qu'aurait pu se passer.
+
+462
+00:21:48,812 --> 00:21:49,993
+[Ross] Mais où est... où est mon manteau ?
+
+463
+00:21:50,033 --> 00:21:52,193
+[Phoebe] Arrêtez pas en arrivant !
+
+464
+00:21:52,233 --> 00:21:53,194
+[Phoebe] Mon taxi est devant la porte.
+
+465
+00:21:53,214 --> 00:21:54,054
+[Phoebe] Je t'emmène à l'aéroport.
+
+466
+00:21:54,074 --> 00:21:55,514
+[Ross] Bon, souhaitez-moi bonne chance.
+
+467
+00:21:55,554 --> 00:21:55,935
+[Ross] Bonne chance !
+
+468
+00:21:55,955 --> 00:21:56,535
+[Ross] Oui, ça va.
+
+469
+00:21:56,555 --> 00:21:57,075
+[Ross] Bonne chance !
+
+470
+00:22:08,938 --> 00:22:10,001
+[Ross] Il n'y a pas de ceinture.
+
+471
+00:22:10,021 --> 00:22:10,862
+[Phoebe] C'est pas grave.
+
+472
+00:22:10,882 --> 00:22:13,227
+[Rachel] Si jamais on heurte quelque chose, le moteur explosera.
+
+473
+00:22:13,267 --> 00:22:15,191
+[Phoebe] Il vaut donc mieux qu'on soit expulsés de la voiture.
+
+474
+00:22:16,073 --> 00:22:18,357
+[Ross] Ben, ça va, ça va, ça va, ça va.
+
+475
+00:22:18,397 --> 00:22:19,981
+[Ross] Démarre.
+
+476
+00:22:20,021 --> 00:22:20,341
+[Ross] D'accord.
+
+477
+00:22:21,138 --> 00:22:22,938
+[Ross] Non, non, je veux au 4, it's 1.
+
+478
+00:22:22,958 --> 00:22:24,459
+[Phoebe] Non, je ne prends pas de passagers.
+
+479
+00:22:24,479 --> 00:22:26,659
+[Ross] D'après la loi, vous êtes obligés d'accepter la course.
+
+480
+00:22:26,679 --> 00:22:28,979
+[Ross] Non, mais vous ne comprenez pas, c'est pas un vrai taxi, monsieur.
+
+481
+00:22:28,999 --> 00:22:30,900
+[Ross] Très bien, quel est votre numéro d'immatriculation ?
+
+482
+00:22:30,920 --> 00:22:34,601
+[Phoebe] Mon numéro d'immatriculation, c'est casse-toi de ce taxi, abruti !
+
+483
+00:22:34,621 --> 00:22:34,781
+[Phoebe] Quoi ?
+
+484
+00:22:34,821 --> 00:22:35,401
+[Phoebe] Casse-toi de ce taxi !
+
+485
+00:22:35,421 --> 00:22:38,381
+[Phoebe] Casse-toi de ce taxi !
+
+486
+00:22:38,421 --> 00:22:42,482
+[Phoebe] Casse-toi de ce taxi !
+
+487
+00:22:43,082 --> 00:22:46,203
+[Joey] Oh, attendez, je peux vous donner mon cadeau de crémanière, maintenant ?
+
+488
+00:22:46,263 --> 00:22:47,323
+[Joey] Ah ben oui, ça t'a le droit.
+
+489
+00:22:47,343 --> 00:22:47,683
+[Joey] Génial.
+
+490
+00:22:56,821 --> 00:23:00,163
+[Joey] Poussin Junior !
+
+491
+00:23:00,183 --> 00:23:03,705
+[Joey] Canard Junior !
+
+492
+00:23:03,725 --> 00:23:14,892
+[Phoebe] Ne vous cachez pas, c'est maman !
+
+493
+00:23:14,912 --> 00:23:16,373
+[Phoebe] Ça y est, maintenant tu pours ouvrir les yeux !
+
+494
+00:23:16,393 --> 00:23:18,054
+[Ross] Attends, on a dépassé le pont ?
+
+495
+00:23:18,094 --> 00:23:18,734
+[Ross] Oui !
+
+496
+00:23:18,754 --> 00:23:21,436
+[Ross] La vieille femme avec le vélo est toujours vivante ?
+
+497
+00:23:21,476 --> 00:23:23,177
+[Ross] Oui, elle est remontée dessus juste après !
+
+498
+00:23:25,036 --> 00:23:27,098
+[Ross] Oh, c'est pas vrai, mais ralentis un peu, Philippe.
+
+499
+00:23:27,118 --> 00:23:29,119
+[Ross] Tu veux pas arriver à temps pour voir Rachel ?
+
+500
+00:23:29,139 --> 00:23:31,381
+[Ross] Si, mais j'ai pas envie de mourir dans ton taxi.
+
+501
+00:23:31,401 --> 00:23:35,304
+[Phoebe] T'aurais dû y songer avant de monter dedans !
+
+502
+00:23:35,324 --> 00:23:36,705
+[Phoebe] Péage.
+
+503
+00:23:36,725 --> 00:23:37,065
+[Phoebe] Quoi ?
+
+504
+00:23:37,105 --> 00:23:39,407
+[Phoebe] On est au péage !
+
+505
+00:23:39,427 --> 00:23:40,408
+[Phoebe] C'est 4 dollars.
+
+506
+00:23:40,468 --> 00:23:44,291
+[Phoebe] Et y a des pièces dans la boîte à gants devant toi.
+
+507
+00:23:44,351 --> 00:23:45,312
+[Ross] Allez, magne !
+
+508
+00:23:45,332 --> 00:23:48,794
+[Ross] Ça vient !
+
+509
+00:23:48,855 --> 00:23:51,897
+[Phoebe] Oh, est-ce qu'elle est bien nettoyée, cette vitre ?
+
+510
+00:24:05,148 --> 00:24:09,833
+[Chandler] On se demandait ce qui pouvait te prendre autant de temps, mais on comprend maintenant que tu t'amusais à faire ça.
+
+511
+00:24:12,145 --> 00:24:13,326
+[Joey] Oh, ça va, ça va.
+
+512
+00:24:13,346 --> 00:24:14,806
+[Joey] J'avais envie de vous faire une surprise.
+
+513
+00:24:14,847 --> 00:24:21,310
+[Joey] Seulement, comme cadeau de crémaillère, j'avais acheté un petit poussin et un petit caneton.
+
+514
+00:24:21,330 --> 00:24:21,670
+[Chandler] C'est vrai ?
+
+515
+00:24:21,690 --> 00:24:23,511
+[Chandler] Tu nous as acheté un poussin et un caneton ?
+
+516
+00:24:23,771 --> 00:24:24,612
+[Phoebe] Oh, oui.
+
+517
+00:24:24,632 --> 00:24:27,233
+[Phoebe] C'est juste ce qu'il faut dans la nouvelle maison avec les enfants.
+
+518
+00:24:27,253 --> 00:24:29,134
+[Phoebe] Des fientes d'oiseaux.
+
+519
+00:24:29,175 --> 00:24:32,076
+[Joey] Ouais, mais ils ont sûrement sauté du babi parce que je n'arrive plus à les retrouver.
+
+520
+00:24:32,096 --> 00:24:33,557
+[Chandler] T'inquiète pas, je vais chercher avec toi.
+
+521
+00:24:33,597 --> 00:24:34,918
+[Phoebe] Et moi, je vais aller surveiller les jumeaux.
+
+522
+00:24:34,938 --> 00:24:35,258
+[Phoebe] D'accord.
+
+523
+00:24:36,479 --> 00:24:37,159
+[Phoebe] Oh, non !
+
+524
+00:24:37,179 --> 00:24:38,320
+[Phoebe] Sur quoi je viens de marcher ?
+
+525
+00:24:39,927 --> 00:24:40,607
+[Chandler] Non, c'est rien.
+
+526
+00:24:40,647 --> 00:24:42,588
+[Chandler] Juste un vieux sandwich.
+
+527
+00:24:42,608 --> 00:24:45,869
+[Joey] T'as osé piétiner mon sandwich ?
+
+528
+00:24:45,909 --> 00:24:49,010
+[Monica] Excuse-moi, je ne savais pas qu'il ne fallait pas piétiner la nourriture qui se trouve par terre.
+
+529
+00:24:49,070 --> 00:24:50,510
+[Joey] Tu le mets dans une assiette et tu t'en vas.
+
+530
+00:24:55,591 --> 00:24:57,352
+[Chandler] Allez, retrouvons les oiseaux.
+
+531
+00:24:57,372 --> 00:25:01,673
+[Joey] D'accord.
+
+532
+00:25:01,733 --> 00:25:07,315
+[Joey] Écoute, t'as entendu ?
+
+533
+00:25:07,375 --> 00:25:08,595
+[Joey] Ils sont dans le baby-foot !
+
+534
+00:25:09,334 --> 00:25:11,195
+[Joey] Alors ça, c'est pas bon.
+
+535
+00:25:11,215 --> 00:25:12,995
+[Joey] Mais il va falloir qu'on les sorte de là.
+
+536
+00:25:13,055 --> 00:25:14,056
+[Chandler] Et comment ?
+
+537
+00:25:14,076 --> 00:25:15,576
+[Joey] Attends, on peut peut-être les attirer.
+
+538
+00:25:15,657 --> 00:25:16,817
+[Joey] Tu sais imiter les oiseaux ?
+
+539
+00:25:16,857 --> 00:25:18,558
+[Chandler] Oui, tous les oiseaux depuis que je suis devenu bûcheron.
+
+540
+00:25:20,639 --> 00:25:23,560
+[Joey] Bon, alors, on pourrait peut-être relever un peu le babi.
+
+541
+00:25:24,100 --> 00:25:25,600
+[Ross] Non, Joey, arrête, la boule !
+
+542
+00:25:38,693 --> 00:25:42,876
+[Chandler] Merci, mon Dieu.
+
+543
+00:25:42,896 --> 00:25:44,297
+[Joey] Mais comment on va les avoir ?
+
+544
+00:25:44,317 --> 00:25:46,639
+[Chandler] J'en sais rien, mais on devrait pouvoir ouvrir ce truc, non ?
+
+545
+00:25:46,679 --> 00:25:47,280
+[Chandler] Allez, on essaie.
+
+546
+00:25:48,341 --> 00:25:53,204
+[Chandler] Oh non, les deux parties sont beaucoup trop bien collées.
+
+547
+00:25:53,244 --> 00:25:56,527
+[Joey] Ça veut dire qu'il va falloir le bousiller pour l'ouvrir ?
+
+548
+00:25:56,547 --> 00:25:57,828
+[Chandler] J'en sais rien.
+
+549
+00:25:57,848 --> 00:25:59,129
+[Chandler] Possible ?
+
+550
+00:25:59,189 --> 00:26:00,690
+[Chandler] Oh ben non !
+
+551
+00:26:00,710 --> 00:26:02,552
+[Chandler] Je sais bien que c'est...
+
+552
+00:26:02,572 --> 00:26:03,933
+[Chandler] que c'est notre baby-foot ?
+
+553
+00:26:07,015 --> 00:26:08,396
+[Joey] Tu sais ce qu'on va faire ?
+
+554
+00:26:08,456 --> 00:26:09,277
+[Joey] On n'a plus le choix.
+
+555
+00:26:09,297 --> 00:26:14,701
+[Joey] Je vais dire comme j'aurais dit dans le film de science-fiction si j'avais eu le rôle, mais...
+
+556
+00:26:14,721 --> 00:26:18,744
+[Joey] Ce sont nos hommes qui sont là-dedans et il faut les récupérer.
+
+557
+00:26:18,764 --> 00:26:25,770
+[Joey] Même si je dois sacrifier la chose la plus importante qui soit dans ma vie, ma machine a remonté le temps.
+
+558
+00:26:25,830 --> 00:26:27,271
+[Chandler] Il s'est tourné ce film, finalement ?
+
+559
+00:26:27,291 --> 00:26:28,092
+[Joey] Budget insuffisant.
+
+560
+00:26:35,653 --> 00:26:37,314
+[Ross] Attends, Ross, où est-ce que tu vas ?
+
+561
+00:26:37,334 --> 00:26:38,195
+[Ross] Chercher Rachel.
+
+562
+00:26:38,215 --> 00:26:41,138
+[Ross] C'est pas pour ça qu'on vient de foncer dans ce taxi de la mort.
+
+563
+00:26:41,158 --> 00:26:41,938
+[Phoebe] Mais comment tu vas faire ?
+
+564
+00:26:41,958 --> 00:26:43,440
+[Phoebe] Tu veux t'avancer vers elle à l'embarquement ?
+
+565
+00:26:43,480 --> 00:26:45,862
+[Phoebe] T'as encore jamais poursuivi quelqu'un dans un aéroport.
+
+566
+00:26:45,882 --> 00:26:49,405
+[Ross] Pas depuis que ma série policière n'est plus à l'antenne.
+
+567
+00:26:49,445 --> 00:26:51,787
+[Phoebe] Il faut que tu prennes un billet pour franchir la sécurité.
+
+568
+00:26:51,807 --> 00:26:53,148
+[Ross] Si je fais ça, on n'y arrivera jamais.
+
+569
+00:26:53,208 --> 00:26:58,332
+[Ross] Pas si tu continues à traîner, manque-toi les fesses !
+
+570
+00:26:58,352 --> 00:27:01,455
+[Ross] Bon, écoutez, si vous pouviez tous marcher un peu moins vite, ce serait super.
+
+571
+00:27:09,363 --> 00:27:11,424
+[Chandler] Madame, votre passeport, s'il vous plaît.
+
+572
+00:27:11,484 --> 00:27:12,945
+[Rachel] Oh, si vous saviez.
+
+573
+00:27:12,965 --> 00:27:14,406
+[Rachel] Avant de partir, je croyais que je l'avais perdu.
+
+574
+00:27:14,426 --> 00:27:15,806
+[Rachel] Mais en fait, on me l'avait planqué.
+
+575
+00:27:15,846 --> 00:27:19,388
+[Rachel] Et je l'ai gardé à la main pour vous le donner.
+
+576
+00:27:19,448 --> 00:27:20,689
+[Joey] Et votre carte d'embarquement.
+
+577
+00:27:20,949 --> 00:27:24,891
+[Rachel] Tout de suite.
+
+578
+00:27:24,971 --> 00:27:27,472
+[Rachel] Oh non, je l'avais.
+
+579
+00:27:27,592 --> 00:27:28,913
+[Chandler] J'arrive pas à le croire.
+
+580
+00:27:28,933 --> 00:27:30,193
+[Chandler] Madame, si vous n'avez pas votre carte...
+
+581
+00:27:30,213 --> 00:27:31,094
+[Rachel] Mais si, je l'ai, je l'ai, je l'ai !
+
+582
+00:27:33,933 --> 00:27:35,374
+[Rachel] Bon, je ne la trouve pas.
+
+583
+00:27:35,394 --> 00:27:39,276
+[Rachel] Mais je me rappelle que j'avais le siège 85C.
+
+584
+00:27:39,296 --> 00:27:42,998
+[Rachel] Parce que c'est la taille de mon soutien-gorge.
+
+585
+00:27:43,018 --> 00:27:45,459
+[Chandler] Madame, vous devez me présenter votre carte d'embarquement.
+
+586
+00:27:45,579 --> 00:27:55,904
+[Rachel] Si j'avais eu le siège 95D, je n'aurais pas eu tous ces problèmes.
+
+587
+00:27:55,944 --> 00:27:57,245
+[Ross] Bonjour, je voudrais un billet.
+
+588
+00:27:57,265 --> 00:27:58,285
+[Phoebe] T'en prends quel ?
+
+589
+00:27:58,325 --> 00:28:01,567
+[Phoebe] Alors je t'ai amené ici jusqu'en taxi et je ne saurais pas comment ça se passe.
+
+590
+00:28:01,607 --> 00:28:02,647
+[Ross] Ça va, deux billets.
+
+591
+00:28:02,667 --> 00:28:03,488
+[Ross] Je voudrais deux billets.
+
+592
+00:28:03,970 --> 00:28:07,333
+[Phoebe] C'est notre lune de miel.
+
+593
+00:28:07,373 --> 00:28:08,714
+[Phoebe] Et votre destination ?
+
+594
+00:28:08,734 --> 00:28:11,156
+[Ross] Je m'en fiche pourvu que ce soit la moins chère.
+
+595
+00:28:11,196 --> 00:28:15,919
+[Phoebe] J'ai beaucoup de chance de t'avoir épousée.
+
+596
+00:28:16,020 --> 00:28:18,361
+[Rachel] Oh non, non, non, c'est pas vrai, mais où est-ce qu'il est ?
+
+597
+00:28:19,883 --> 00:28:22,905
+[Rachel] Oh, oh, oh, je l'ai, je l'ai retrouvé, je l'ai retrouvé.
+
+598
+00:28:22,925 --> 00:28:24,947
+[Rachel] Je vous avais dit que je le retrouverais, espèce de face de rat.
+
+599
+00:28:24,967 --> 00:28:26,528
+[Rachel] Vous n'êtes pas les mêmes que tout à l'heure.
+
+600
+00:28:26,588 --> 00:28:30,171
+[Rachel] Excusez-moi.
+
+601
+00:28:30,211 --> 00:28:31,432
+[Ross] Voilà, vol 421 pour Paris.
+
+602
+00:28:34,700 --> 00:28:36,201
+[Ross] Je le vois pas, tu le vois, toi ?
+
+603
+00:28:36,221 --> 00:28:37,361
+[Phoebe] Non, on l'aurait manqué.
+
+604
+00:28:37,421 --> 00:28:40,623
+[Ross] Non, non, c'est impossible, il décolle pas avant 20 minutes.
+
+605
+00:28:40,683 --> 00:28:42,264
+[Phoebe] Et si on avait un mauvais numéro de vol ?
+
+606
+00:28:42,664 --> 00:28:47,667
+[Phoebe] Oh, non.
+
+607
+00:28:47,727 --> 00:28:48,607
+[Phoebe] Allô ?
+
+608
+00:28:48,627 --> 00:28:49,908
+[Phoebe] Salut, c'est moi, je te passe, Ross.
+
+609
+00:28:49,928 --> 00:28:52,429
+[Phoebe] Vas-y.
+
+610
+00:28:52,449 --> 00:28:53,429
+[Ross] Salut, écoute...
+
+611
+00:28:53,490 --> 00:28:56,711
+[Monica] Oh, Ross, si tu pouvais entendre tous les petits bruits que font les jumeaux, c'est super.
+
+612
+00:28:56,731 --> 00:28:57,992
+[Phoebe] Tiens, écoute.
+
+613
+00:28:58,012 --> 00:28:59,533
+[Ross] Mais, Monica...
+
+614
+00:28:59,553 --> 00:29:00,613
+[Ross] Mon...
+
+615
+00:29:00,633 --> 00:29:01,914
+[Ross] Monica !
+
+616
+00:29:01,934 --> 00:29:02,674
+[Ross] Monica !
+
+617
+00:29:02,694 --> 00:29:03,575
+[Ross] Monica !
+
+618
+00:29:03,615 --> 00:29:04,035
+[Ross] Monica !
+
+619
+00:29:05,584 --> 00:29:07,604
+[Monica] Oh, c'est dommage, tout à l'heure, ils en faisaient.
+
+620
+00:29:07,644 --> 00:29:08,205
+[Ross] Oui, c'est bien.
+
+621
+00:29:08,265 --> 00:29:08,645
+[Ross] Attends, écoute.
+
+622
+00:29:08,665 --> 00:29:11,505
+[Phoebe] Attends, attends, les balles qui recommencent.
+
+623
+00:29:11,525 --> 00:29:15,806
+[Ross] Monica, Monica, Monica, Monica.
+
+624
+00:29:15,826 --> 00:29:16,366
+[Phoebe] Monica.
+
+625
+00:29:16,386 --> 00:29:17,726
+[Ross] C'est trop mignon, t'y trouves pas?
+
+626
+00:29:17,746 --> 00:29:20,507
+[Ross] Oui, c'était merveilleux, écoute.
+
+627
+00:29:20,527 --> 00:29:22,587
+[Ross] Je voudrais des renseignements sur le vol que prend Rachel.
+
+628
+00:29:23,128 --> 00:29:24,828
+[Phoebe] Ah, attends.
+
+629
+00:29:24,848 --> 00:29:24,988
+[Phoebe] Oui.
+
+630
+00:29:25,008 --> 00:29:27,348
+[Monica] Bon, alors, c'est le vol 421, départ 20h40.
+
+631
+00:29:27,368 --> 00:29:29,829
+[Ross] Oui, tout ça, je l'ai, seulement il n'est pas affiché.
+
+632
+00:29:29,869 --> 00:29:30,589
+[Phoebe] Tout ce que j'ai, là.
+
+633
+00:29:30,609 --> 00:29:32,189
+[Phoebe] Vol 421, 20h40, aéroport de Newark.
+
+634
+00:29:32,229 --> 00:29:32,849
+[Phoebe] Quoi?
+
+635
+00:29:32,909 --> 00:29:34,430
+[Monica] Aéroport de Newark.
+
+636
+00:29:37,133 --> 00:29:39,955
+[Ross] Pourquoi et où est-ce que vous êtes ?
+
+637
+00:29:39,995 --> 00:29:44,077
+[Ross] JFK.
+
+638
+00:29:44,097 --> 00:29:45,517
+[SPEAKER_UNKNOWN] Merci.
+
+639
+00:30:11,099 --> 00:30:15,440
+[Chandler] Ne vous inquiétez pas, les gars, on va bientôt vous sortir de là.
+
+640
+00:30:15,480 --> 00:30:18,401
+[Chandler] Et on vous achètera par la même occasion des petits sonotones pour oiseaux.
+
+641
+00:30:19,061 --> 00:30:24,702
+[Chandler] Bon, allez.
+
+642
+00:30:24,722 --> 00:30:27,043
+[Joey] Quand faut y aller, faut y aller.
+
+643
+00:30:27,123 --> 00:30:35,424
+[Chandler] Qu'est-ce qui se passe ?
+
+644
+00:30:35,444 --> 00:30:37,485
+[Joey] J'ai envie de faire mes adieux à ce baby-foot avant.
+
+645
+00:30:40,188 --> 00:30:43,390
+[Joey] Oui, je comprends.
+
+646
+00:30:45,711 --> 00:30:48,132
+[Joey] Allez.
+
+647
+00:30:48,152 --> 00:30:56,957
+[Joey] Babi, tu nous as offert énormément de moments de grande valeur.
+
+648
+00:30:56,997 --> 00:31:07,803
+[Joey] Quant à vous, les gars, Jordan, Victor, Joël, enfin, tous autant que vous êtes, que pourrais-je vous dire ?
+
+649
+00:31:07,823 --> 00:31:08,444
+[Joey] Vous, les gars...
+
+650
+00:31:09,516 --> 00:31:16,461
+[Joey] Nous sommes vraiment très fiers de vous.
+
+651
+00:31:16,481 --> 00:31:18,063
+[Joey] Tu veux dire quelque chose ?
+
+652
+00:31:18,083 --> 00:31:21,185
+[Chandler] J'en sais rien.
+
+653
+00:31:21,205 --> 00:31:23,286
+[Chandler] Si, peut-être.
+
+654
+00:31:23,306 --> 00:31:32,613
+[Chandler] Pour la dernière fois, bien joué, bien joué, bien joué, bien joué, bien joué, bien joué.
+
+655
+00:31:32,653 --> 00:31:37,637
+[Joey] Bien joué.
+
+656
+00:31:37,657 --> 00:31:38,538
+[Joey] Bon, allez, on y va ?
+
+657
+00:31:39,262 --> 00:31:50,566
+[Joey] J'y arrive pas.
+
+658
+00:31:50,626 --> 00:31:53,487
+[Chandler] Moi non plus, j'y arriverai pas.
+
+659
+00:31:53,527 --> 00:31:54,668
+[Chandler] Alors, vous les avez retrouvés ?
+
+660
+00:31:54,688 --> 00:31:56,528
+[Joey] Oui, ils sont coincés à l'intérieur du baby-foot.
+
+661
+00:31:56,568 --> 00:31:59,069
+[Chandler] Il faut le casser pour l'ouvrir, mais aucun de nous n'a le courage de le faire.
+
+662
+00:32:00,210 --> 00:32:01,730
+[Phoebe] Je comprends.
+
+663
+00:32:01,750 --> 00:32:03,151
+[Phoebe] C'est forcément trop difficile.
+
+664
+00:32:04,712 --> 00:32:05,692
+[Monica] Je vais le faire, donnez-moi ça !
+
+665
+00:32:11,577 --> 00:32:11,997
+[Ross] Phoebe !
+
+666
+00:32:12,057 --> 00:32:17,159
+[Phoebe] Oh non, non, non !
+
+667
+00:32:17,179 --> 00:32:19,120
+[Phoebe] J'avais jamais roulé aussi vite auparavant !
+
+668
+00:32:20,020 --> 00:32:21,721
+[Ross] Bon, ça suffit, arrête, laisse tomber.
+
+669
+00:32:21,761 --> 00:32:23,821
+[Ross] Newark doit être au moins à une heure de route.
+
+670
+00:32:23,861 --> 00:32:25,402
+[Ross] On pourra jamais arriver à temps.
+
+671
+00:32:25,442 --> 00:32:27,423
+[Phoebe] Elle a son portable, tu lui téléphones.
+
+672
+00:32:27,443 --> 00:32:29,383
+[Ross] J'ai pas envie de raconter tout ça au téléphone.
+
+673
+00:32:29,423 --> 00:32:31,224
+[Phoebe] Oui, sauf que là, tu n'as pas d'autre choix.
+
+674
+00:32:31,264 --> 00:32:32,305
+[Phoebe] Non, non, Phoebe !
+
+675
+00:32:38,826 --> 00:32:39,266
+[Phoebe] Allô ?
+
+676
+00:32:39,286 --> 00:32:39,827
+[Phoebe] Rachel !
+
+677
+00:32:39,867 --> 00:32:40,607
+[Phoebe] Oh, je suis contente !
+
+678
+00:32:40,747 --> 00:32:42,988
+[Phoebe] Et pendant que j'y pense, tu viens de monter à bord ?
+
+679
+00:32:43,048 --> 00:32:43,488
+[Phoebe] Oui.
+
+680
+00:32:43,529 --> 00:32:46,630
+[Phoebe] Eh ben, je peux te dire qu'on l'aurait trouvé si on s'était pas gouré d'aéroport.
+
+681
+00:32:46,750 --> 00:32:49,151
+[Ross] Ouais.
+
+682
+00:32:49,232 --> 00:32:51,993
+[Phoebe] Euh, bon, quitte pas une seconde.
+
+683
+00:32:52,033 --> 00:32:52,593
+[Phoebe] Vas-y.
+
+684
+00:32:52,633 --> 00:32:53,534
+[Rachel] Mais...
+
+685
+00:32:53,554 --> 00:32:54,574
+[Rachel] Phoebe, qu'est-ce qui se passe ?
+
+686
+00:32:54,594 --> 00:32:54,995
+[Rachel] Tout va bien ?
+
+687
+00:32:57,756 --> 00:32:59,117
+[Rachel] Euh... Non, je dois t'avouer que non.
+
+688
+00:33:00,145 --> 00:33:02,646
+[Phoebe] Non, il faut que tu descendes tout de suite de cet appareil.
+
+689
+00:33:02,666 --> 00:33:04,007
+[Phoebe] Mais pourquoi ?
+
+690
+00:33:04,027 --> 00:33:06,408
+[Phoebe] J'ai la sensation qu'il va y avoir un problème, tu sais.
+
+691
+00:33:06,428 --> 00:33:12,552
+[Phoebe] L'impression qu'il doit y avoir quelque chose de douteux au niveau de la phalange gauche.
+
+692
+00:33:12,572 --> 00:33:15,633
+[Rachel] Non, chérie, je suis sûre qu'il n'y a aucun problème dans cet appareil.
+
+693
+00:33:15,673 --> 00:33:16,674
+[Rachel] Allez, faut que je te laisse.
+
+694
+00:33:16,694 --> 00:33:17,454
+[Rachel] Je t'aime, Phoebe.
+
+695
+00:33:17,474 --> 00:33:19,656
+[Rachel] Et je te téléphone à l'instant précis où j'arrive à Paris.
+
+696
+00:33:23,338 --> 00:33:24,118
+[Ross] Qu'est-ce que c'était ?
+
+697
+00:33:25,578 --> 00:33:32,520
+[Rachel] Rien, c'est une amie un peu folle qui me demandait de quitter l'appareil parce qu'elle avait eu la sensation qu'il allait y avoir un problème au niveau de la phalange gauche.
+
+698
+00:33:32,560 --> 00:33:37,722
+[Chandler] Bon, écoutez, c'est un très mauvais présage.
+
+699
+00:33:37,742 --> 00:33:41,623
+[Rachel] Vous inquiétez pas, elle a toujours vu des trucs comme ça et il s'avère que c'est presque jamais vrai.
+
+700
+00:33:41,664 --> 00:33:42,844
+[Chandler] Mais j'imagine que ça l'est parfois.
+
+701
+00:33:46,955 --> 00:33:47,555
+[Ross] Qu'est-ce que vous faites ?
+
+702
+00:33:47,575 --> 00:33:48,916
+[Chandler] Rien, mais je n'ai pas envie de prendre cet avis.
+
+703
+00:33:48,976 --> 00:33:50,137
+[Ross] Excusez-moi, monsieur.
+
+704
+00:33:50,157 --> 00:33:50,737
+[Ross] Où est-ce que vous allez ?
+
+705
+00:33:50,757 --> 00:34:01,182
+[Chandler] Il faut que je quitte cet appareil, oui, parce que son ami a eu la sensation qu'il y avait un problème au niveau de la phalange gauche.
+
+706
+00:34:01,202 --> 00:34:04,124
+[Rachel] Je pourrais avoir des cacahuètes ?
+
+707
+00:34:04,144 --> 00:34:05,224
+[Rachel] Qu'est-ce qu'il a, cet appareil ?
+
+708
+00:34:05,244 --> 00:34:06,725
+[Ross] Cet appareil n'a absolument rien.
+
+709
+00:34:06,825 --> 00:34:07,425
+[Ross] Ah oui ?
+
+710
+00:34:07,445 --> 00:34:08,526
+[Ross] Et la phalange gauche ?
+
+711
+00:34:08,546 --> 00:34:10,327
+[Ross] Cet avion n'a pas de phalange.
+
+712
+00:34:10,367 --> 00:34:11,347
+[Chandler] Ah ben voilà autre chose.
+
+713
+00:34:11,367 --> 00:34:12,928
+[Chandler] Cet appareil n'a même pas de phalange.
+
+714
+00:34:14,007 --> 00:34:15,347
+[Ross] J'ai pas du tout envie de voler sur ça.
+
+715
+00:34:15,367 --> 00:34:16,308
+[Ross] Je vous en prie, madame.
+
+716
+00:34:16,328 --> 00:34:16,988
+[Ross] Asseyez-vous.
+
+717
+00:34:17,348 --> 00:34:18,548
+[Chandler] Il faut tous descendre de l'avion.
+
+718
+00:34:18,609 --> 00:34:23,430
+[Chandler] Il paraît qu'il n'a pas de phalanges.
+
+719
+00:34:23,570 --> 00:34:26,651
+[Rachel] C'est totalement ridicule.
+
+720
+00:34:26,731 --> 00:34:28,952
+[Chandler] Ok, j'arrive.
+
+721
+00:34:29,132 --> 00:34:41,976
+[Phoebe] Et voilà, j'ai fait ce que j'avais à faire.
+
+722
+00:34:44,123 --> 00:34:47,185
+[Chandler] Tu as été impressionnante.
+
+723
+00:34:47,245 --> 00:34:51,367
+[Joey] Oui, tu ne t'es même pratiquement pas servi d'outil.
+
+724
+00:34:51,427 --> 00:34:52,928
+[Phoebe] Oui, les outils, ça me ralentissait.
+
+725
+00:34:54,049 --> 00:34:56,611
+[Phoebe] Bon, allez, je vais retourner auprès de mes bébés.
+
+726
+00:34:56,651 --> 00:35:02,394
+[Phoebe] À plus tard, les filles.
+
+727
+00:35:02,414 --> 00:35:04,315
+[Chandler] Désolé pour ton baby-foot.
+
+728
+00:35:04,335 --> 00:35:06,056
+[Chandler] C'est rien.
+
+729
+00:35:06,096 --> 00:35:08,878
+[Chandler] Tu t'en paieras un neuf ?
+
+730
+00:35:08,918 --> 00:35:10,539
+[Joey] Sûrement pas.
+
+731
+00:35:10,559 --> 00:35:13,641
+[Joey] Non, je ne suis pas sûr d'avoir envie de jouer après ton départ.
+
+732
+00:35:18,591 --> 00:35:20,352
+[Chandler] On a tout de même réussi à sauver ces deux-là.
+
+733
+00:35:20,412 --> 00:35:28,456
+[Joey] Ouais, on s'est fait beaucoup de soucis pour vous.
+
+734
+00:35:28,496 --> 00:35:34,519
+[Chandler] Je crois qu'il va falloir que je m'habitue à ce qu'on me fasse caca dans les mains.
+
+735
+00:35:34,539 --> 00:35:43,464
+[Joey] Ouais, ils vont me manquer ces deux-là.
+
+736
+00:35:43,484 --> 00:35:45,185
+[Joey] C'était sympa d'avoir à nouveau des oiseaux.
+
+737
+00:35:47,553 --> 00:35:49,154
+[Chandler] Je pense à un truc.
+
+738
+00:35:49,174 --> 00:35:51,714
+[Chandler] Tu devrais peut-être les garder avec toi.
+
+739
+00:35:51,734 --> 00:35:52,274
+[Chandler] Quoi ?
+
+740
+00:35:52,315 --> 00:35:54,535
+[Chandler] Oui, nous, on va avoir pas mal de trucs à gérer ces temps-ci.
+
+741
+00:35:54,655 --> 00:35:56,556
+[Chandler] Et qui plus est, ici, ils ont leur propre chambre.
+
+742
+00:35:58,857 --> 00:36:00,257
+[Joey] Je pourrais aussi avoir une noix.
+
+743
+00:36:02,718 --> 00:36:05,078
+[Chandler] Tu sais, je crois que tu devrais arrêter au niveau basse-cour.
+
+744
+00:36:05,139 --> 00:36:10,020
+[Joey] Je te remercie.
+
+745
+00:36:10,040 --> 00:36:11,140
+[Joey] Vous avez entendu, les gars ?
+
+746
+00:36:11,160 --> 00:36:12,541
+[Joey] Vous pouvez rester ici.
+
+747
+00:36:12,581 --> 00:36:15,202
+[Joey] Et c'est une bonne chose.
+
+748
+00:36:15,282 --> 00:36:16,002
+[Joey] Oui, parce que...
+
+749
+00:36:18,425 --> 00:36:23,986
+[Joey] T'aurais une raison pour venir me rendre visite.
+
+750
+00:36:24,006 --> 00:36:25,766
+[Chandler] Je crois que je peux en trouver une autre de raison.
+
+751
+00:36:34,988 --> 00:36:44,770
+[Chandler] Bon, alors, étreinte embarrassée ou poignée de main de mec branché ?
+
+752
+00:36:44,830 --> 00:36:46,890
+[Joey] Ouais, vaut mieux la poignée de main de mec branché.
+
+753
+00:36:49,002 --> 00:37:08,573
+[Joey] Madame, je vous assure que cet avion est très bien.
+
+754
+00:37:08,593 --> 00:37:10,314
+[Chandler] Vous avez réparé la phalange gauche.
+
+755
+00:37:12,515 --> 00:37:14,356
+[Joey] Oui, la phalange est réparée.
+
+756
+00:37:14,376 --> 00:37:17,378
+[Joey] Je peux même vous dire qu'en plus, on en a remis tout un jeu à bord, au cas où.
+
+757
+00:37:24,345 --> 00:37:25,086
+[Ross] Où est-elle ?
+
+758
+00:37:25,106 --> 00:37:25,826
+[Ross] Je la vois pas.
+
+759
+00:37:25,866 --> 00:37:26,426
+[Ross] Rachel !
+
+760
+00:37:26,466 --> 00:37:27,147
+[Ross] Rachel Green !
+
+761
+00:37:27,167 --> 00:37:28,608
+[Ross] Tiens, elle est là !
+
+762
+00:37:28,648 --> 00:37:30,029
+[Ross] Rachel !
+
+763
+00:37:30,089 --> 00:37:31,810
+[Joey] Rachel !
+
+764
+00:37:31,850 --> 00:37:33,671
+[Joey] Attendez, attendez, vous avez votre carte d'embarquement.
+
+765
+00:37:33,691 --> 00:37:35,692
+[Ross] Je voudrais juste parler à quelqu'un qui va monter à bord de l'avion.
+
+766
+00:37:35,712 --> 00:37:38,074
+[Ross] Vous ne pouvez pas aller plus loin sans carte d'embarquement.
+
+767
+00:37:38,094 --> 00:37:38,995
+[Ross] Vous croyez que... Rachel !
+
+768
+00:37:39,015 --> 00:37:44,078
+[Rachel] Mais qu'est-ce...
+
+769
+00:37:44,098 --> 00:37:45,399
+[Rachel] Oh mon Dieu, mais qu'est-ce que ça veut dire ?
+
+770
+00:37:45,419 --> 00:37:47,220
+[Rachel] Qu'est-ce que vous faites ici ?
+
+771
+00:37:47,240 --> 00:37:49,061
+[Rachel] Vas-y, c'est à toi.
+
+772
+00:37:49,081 --> 00:37:49,722
+[Rachel] Quoi ?
+
+773
+00:37:49,742 --> 00:37:50,822
+[Rachel] Dis-moi ce qu'il y a, tu me fais peur là.
+
+774
+00:37:50,862 --> 00:37:51,503
+[Rachel] Qu'est-ce qu'il se passe ?
+
+775
+00:37:52,976 --> 00:37:54,937
+[Ross] Voilà, je voulais te dire...
+
+776
+00:37:54,997 --> 00:37:56,618
+[Ross] Oui ?
+
+777
+00:37:56,638 --> 00:37:58,099
+[Ross] Ne t'en vas pas.
+
+778
+00:37:58,119 --> 00:37:59,039
+[Ross] Quoi ?
+
+779
+00:37:59,059 --> 00:38:00,740
+[Ross] Je t'en supplie, reste avec moi.
+
+780
+00:38:00,760 --> 00:38:03,381
+[Ross] Je suis totalement amoureux de toi, alors je t'en prie, ne pars pas.
+
+781
+00:38:04,962 --> 00:38:06,143
+[Ross] Oh, mon Dieu !
+
+782
+00:38:06,163 --> 00:38:12,586
+[Ross] Je sais, je sais que je n'aurais jamais dû attendre jusque-là pour te le dire, mais c'était stupide, je sais, je te demande pardon.
+
+783
+00:38:12,626 --> 00:38:16,408
+[Ross] Mais maintenant, je te le dis, je t'aime, Rachel.
+
+784
+00:38:16,468 --> 00:38:19,229
+[Ross] Alors ne prends pas cet avion.
+
+785
+00:38:19,269 --> 00:38:21,751
+[Joey] Mademoiselle, est-ce que vous montez à bord ?
+
+786
+00:38:21,771 --> 00:38:22,551
+[Ross] Non, attends, attends.
+
+787
+00:38:24,228 --> 00:38:26,610
+[Ross] Je sais que toi aussi tu m'aimes.
+
+788
+00:38:26,630 --> 00:38:29,372
+[Ross] J'en suis certain.
+
+789
+00:38:29,412 --> 00:38:30,974
+[Rachel] Mademoiselle ?
+
+790
+00:38:30,994 --> 00:38:32,895
+[Rachel] Je...
+
+791
+00:38:32,935 --> 00:38:33,676
+[Rachel] Il faut que je monte à bord.
+
+792
+00:38:33,696 --> 00:38:35,157
+[Rachel] Non, t'es pas forcé.
+
+793
+00:38:35,297 --> 00:38:37,839
+[Rachel] Tout le monde m'attend, Ross.
+
+794
+00:38:37,859 --> 00:38:40,401
+[Rachel] Je regrette, je peux rien faire, je suis désolée.
+
+795
+00:38:40,441 --> 00:38:41,042
+[Rachel] Vraiment désolée.
+
+796
+00:38:41,843 --> 00:38:43,864
+[Ross] Rachel.
+
+797
+00:38:43,884 --> 00:38:44,685
+[Rachel] Je te demande pardon.
+
+798
+00:39:01,117 --> 00:39:02,497
+[Ross] J'ai vraiment cru qu'elle resterait.
+
+799
+00:39:04,998 --> 00:39:20,281
+[Rachel] Je suis désolée.
+
+800
+00:39:20,321 --> 00:39:22,221
+[Phoebe] Voilà.
+
+801
+00:39:22,241 --> 00:39:23,702
+[Phoebe] Ça y est.
+
+802
+00:39:23,722 --> 00:39:27,122
+[Phoebe] Tout est emballé.
+
+803
+00:39:27,142 --> 00:39:29,163
+[Chandler] Waouh.
+
+804
+00:39:29,183 --> 00:39:29,843
+[Chandler] Ça fait bizarre.
+
+805
+00:39:30,188 --> 00:39:31,268
+[Phoebe] Ah, t'as raison.
+
+806
+00:39:33,569 --> 00:39:34,329
+[Joey] Ouais.
+
+807
+00:39:34,389 --> 00:39:38,011
+[Joey] Euh, y a plus rien à manger, alors.
+
+808
+00:39:38,031 --> 00:39:39,791
+[Phoebe] J'ai mis trois plats de lasagne dans ton frigo.
+
+809
+00:39:41,732 --> 00:39:43,032
+[Joey] Oh, je t'aime, toi.
+
+810
+00:39:43,092 --> 00:39:47,534
+[Phoebe] Oh, salut.
+
+811
+00:39:47,654 --> 00:39:49,835
+[Joey] Alors, vous avez pu arriver à temps ?
+
+812
+00:39:49,895 --> 00:39:56,417
+[Phoebe] Oui, oui, il a parlé, mais elle a quand même pris son avion.
+
+813
+00:39:56,477 --> 00:39:56,917
+[Chandler] Où est Ross ?
+
+814
+00:39:57,809 --> 00:40:17,862
+[Chandler] Il est rentré chez lui, il n'avait envie de voir personne.
+
+815
+00:40:17,902 --> 00:40:22,265
+[Rachel] Ross, bonsoir, c'est moi.
+
+816
+00:40:22,285 --> 00:40:25,627
+[Rachel] Je viens de monter à bord de l'avion et je me sens vraiment mal.
+
+817
+00:40:27,336 --> 00:40:32,459
+[Rachel] Ce n'est pas du tout comme ça que j'aurais voulu que les choses se terminent entre nous.
+
+818
+00:40:32,479 --> 00:40:40,965
+[Rachel] Je dois t'avouer que je ne m'attendais pas du tout à te voir et pourtant tout d'un coup tu as été là devant moi à dire toutes ces choses.
+
+819
+00:40:40,985 --> 00:40:46,449
+[Rachel] Maintenant que je suis assise, j'ai le temps de repenser à tout ce que moi j'aurais voulu te dire et que je n'ai pas dit.
+
+820
+00:40:48,250 --> 00:40:53,333
+[Rachel] Oui, parce que je n'ai même pas su te dire que moi aussi je t'aime.
+
+821
+00:40:53,353 --> 00:40:54,454
+[Rachel] Parce que je t'aime, c'est évident.
+
+822
+00:40:54,494 --> 00:40:55,535
+[Rachel] Je t'aime.
+
+823
+00:40:55,555 --> 00:40:55,955
+[Rachel] Je t'aime.
+
+824
+00:40:58,060 --> 00:41:00,844
+[Rachel] Je t'aime.
+
+825
+00:41:00,864 --> 00:41:03,207
+[Rachel] Je t'aime.
+
+826
+00:41:03,227 --> 00:41:05,570
+[Rachel] Mais qu'est-ce que je fous là, moi ?
+
+827
+00:41:05,590 --> 00:41:09,536
+[Rachel] Je t'aime, Ross.
+
+828
+00:41:09,576 --> 00:41:11,058
+[Rachel] Il faut que je te vois.
+
+829
+00:41:11,118 --> 00:41:12,780
+[Rachel] Il faut que je sorte de cet avion.
+
+830
+00:41:12,800 --> 00:41:13,822
+[Ross] Oh, mince, alors !
+
+831
+00:41:14,813 --> 00:41:16,393
+[Rachel] S'il vous plaît, excusez-moi.
+
+832
+00:41:16,413 --> 00:41:17,934
+[Rachel] Mademoiselle, retournez-vous asseoir, s'il vous plaît.
+
+833
+00:41:17,954 --> 00:41:21,294
+[Rachel] Non, non, je suis vraiment désolée, mais il faut que je sorte de cet appareil, voyez-vous.
+
+834
+00:41:21,374 --> 00:41:23,355
+[Rachel] Il faut que j'aille dire à quelqu'un que je l'aime.
+
+835
+00:41:23,375 --> 00:41:24,595
+[Rachel] Vous ne pouvez pas descendre, mademoiselle.
+
+836
+00:41:24,615 --> 00:41:28,356
+[Ross] Mais laissez-la sortir de cet appareil.
+
+837
+00:41:28,396 --> 00:41:30,336
+[Rachel] Non, vous devez absolument regagner votre place.
+
+838
+00:41:30,376 --> 00:41:32,636
+[Rachel] Je vous en prie, mademoiselle, vous ne comprenez pas.
+
+839
+00:41:32,656 --> 00:41:35,477
+[Ross] Mais essayez de comprendre.
+
+840
+00:41:35,497 --> 00:41:39,658
+[Rachel] S'il vous plaît, mademoiselle, il n'y a vraiment aucun moyen pour que je sorte de cette...
+
+841
+00:41:39,678 --> 00:41:40,478
+[Ross] Non, non !
+
+842
+00:41:42,347 --> 00:41:43,448
+[Ross] Oh, bon sang !
+
+843
+00:41:43,508 --> 00:41:44,649
+[Ross] Est-ce qu'elle est arrivée à sortir ?
+
+844
+00:41:44,669 --> 00:41:48,472
+[Ross] Est-ce qu'elle a pu sortir de l'appareil ?
+
+845
+00:41:48,492 --> 00:42:00,981
+[Rachel] Je suis sortie de l'appareil.
+
+846
+00:42:01,001 --> 00:42:02,082
+[Ross] T'es sortie de l'appareil ?
+
+847
+00:42:15,179 --> 00:42:17,920
+[Rachel] Je t'aime tellement, si tu savais.
+
+848
+00:42:17,940 --> 00:42:18,840
+[Ross] Je t'aime, moi aussi.
+
+849
+00:42:18,880 --> 00:42:20,620
+[Ross] Et crois-moi, plus jamais je ne te laisserai t'en aller.
+
+850
+00:42:20,640 --> 00:42:22,541
+[Rachel] Tant mieux, parce que c'est ici que j'ai envie de vivre.
+
+851
+00:42:23,121 --> 00:42:25,661
+[Rachel] Oui, et je ne veux plus qu'on se dispute, qu'on foute tout en l'air.
+
+852
+00:42:25,681 --> 00:42:26,421
+[Ross] Moi non plus.
+
+853
+00:42:26,481 --> 00:42:27,042
+[Ross] On est d'accord.
+
+854
+00:42:27,082 --> 00:42:29,982
+[Ross] Maintenant, il faut arrêter avec toutes nos stupidités.
+
+855
+00:42:30,002 --> 00:42:31,683
+[Ross] C'est toi et moi à présent et rien d'autre.
+
+856
+00:42:31,723 --> 00:42:32,623
+[Ross] Rien d'autre.
+
+857
+00:42:32,643 --> 00:42:34,003
+[Ross] Enfin, sauf si on fait une pause.
+
+858
+00:42:44,847 --> 00:43:07,246
+[Ross] Laisse tomber les blagues maintenant, Ross.
+
+859
+00:43:07,266 --> 00:43:09,548
+[Monica] Faites attention avec ça, ça appartenait à ma grand-mère.
+
+860
+00:43:09,568 --> 00:43:10,849
+[Phoebe] Prenez-en soin.
+
+861
+00:43:10,869 --> 00:43:11,129
+[Phoebe] Merci.
+
+862
+00:43:12,425 --> 00:43:15,207
+[Monica] En revanche, ça, si ça peut tomber du camion, ça m'arrangerait.
+
+863
+00:43:15,227 --> 00:43:19,809
+[Phoebe] Tenez.
+
+864
+00:43:24,932 --> 00:43:27,933
+[Ross] Wow.
+
+865
+00:43:27,953 --> 00:43:29,954
+[Rachel] J'allais le dire.
+
+866
+00:43:29,974 --> 00:43:34,077
+[Rachel] Ça paraît plus petit, finalement, non ?
+
+867
+00:43:34,137 --> 00:43:36,438
+[Joey] Est-ce que les murs ont toujours été mauves ?
+
+868
+00:43:40,391 --> 00:43:42,312
+[Chandler] Regardez autour de vous, les enfants.
+
+869
+00:43:42,332 --> 00:43:45,533
+[Chandler] Ça a été votre premier foyer.
+
+870
+00:43:45,573 --> 00:43:51,735
+[Chandler] Et ça a été un endroit sympa, rempli d'amour et de rire.
+
+871
+00:43:51,755 --> 00:43:55,317
+[Chandler] Mais le plus important, grâce au plafonnement des loyers, c'est que c'était une super bonne affaire.
+
+872
+00:43:55,417 --> 00:44:00,739
+[Phoebe] Allez, viens, on y va.
+
+873
+00:44:00,759 --> 00:44:04,780
+[Phoebe] Vous vous rendez compte qu'à un moment ou à un autre, nous avons tous vécu dans cet appartement ?
+
+874
+00:44:07,081 --> 00:44:08,542
+[Ross] Oui, c'est vrai.
+
+875
+00:44:08,562 --> 00:44:09,062
+[Ross] Non, pas moi.
+
+876
+00:44:11,399 --> 00:44:22,242
+[Monica] Attends un peu, tu as l'air d'oublier l'été où tu es venue vivre ici avec grand-mère, à l'époque où tu voulais devenir danseur.
+
+877
+00:44:22,282 --> 00:44:30,385
+[Ross] Vous vous rendez compte qu'on a presque failli tenir dix ans sans que ça refasse surface ?
+
+878
+00:44:30,445 --> 00:44:32,005
+[Phoebe] Oh, chérie, j'allais oublier.
+
+879
+00:44:32,025 --> 00:44:34,146
+[Phoebe] J'ai promis à Trigger qu'on lui laisserait nos clés.
+
+880
+00:44:34,306 --> 00:44:34,646
+[Chandler] Bien sûr.
+
+881
+00:45:09,970 --> 00:45:12,271
+[Joey] Je crois que cette fois, ça y est.
+
+882
+00:45:12,311 --> 00:45:14,973
+[Joey] Ouais.
+
+883
+00:45:15,033 --> 00:45:15,693
+[Joey] Il y a des chances.
+
+884
+00:45:18,435 --> 00:45:21,356
+[Phoebe] C'est plus difficile que je l'aurais imaginé.
+
+885
+00:45:21,376 --> 00:45:26,319
+[Chandler] T'inquiète pas, ça va aller.
+
+886
+00:45:26,399 --> 00:45:34,524
+[Chandler] On y va ?
+
+887
+00:45:34,564 --> 00:45:38,546
+[Rachel] Est-ce que vous êtes obligés d'aller dans votre maison tout de suite ou vous avez un peu de temps devant vous ?
+
+888
+00:45:42,423 --> 00:45:44,147
+[Phoebe] On a le temps, oui.
+
+889
+00:45:44,168 --> 00:45:46,454
+[Phoebe] Alors on pourrait peut-être aller boire un café ?
+
+890
+00:45:48,059 --> 00:45:48,339
+[Rachel] Ouais.
+
+891
+00:45:48,359 --> 00:45:49,322
+[Rachel] D'accord.
+
+892
+00:45:49,362 --> 00:45:49,623
+[Chandler] Où ça ?
